@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T15:06:25.061Z",
+  "updatedAt": "2026-11-29T23:43:01.778Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
@@ -23,7 +23,7 @@
   "metals": {
     "goldUSD": 3653.65,
     "oilUSD": 79,
-    "updatedAt": "2026-11-29T15:06:25.061Z",
+    "updatedAt": "2026-11-29T23:43:01.778Z",
     "gold24KUSD": 117.47,
     "gold21KUSD": 102.78,
     "gold18KUSD": 88.1,
@@ -64,39 +64,39 @@
   "news": {
     "ai": [
       {
+        "title": "Vercel applies for .vercel TLD in ICANN 2026 – the namespace for AI slop begins",
+        "url": "https://ntlddata.com/applications/applicant/vercel-inc",
+        "points": 13,
+        "comments": 3,
+        "created_at": "2026-11-29T18:49:21.000Z"
+      },
+      {
+        "title": "Show HN: Flat fee inference limited by speed, not tokens",
+        "url": "https://wideband.dev/app?promo=HACKERNEWS",
+        "points": 24,
+        "comments": 23,
+        "created_at": "2026-11-29T18:35:17.000Z"
+      },
+      {
+        "title": "Advertisement urging end of US Military aid to Israel dropped by NBC",
+        "url": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports",
+        "points": 16,
+        "comments": 0,
+        "created_at": "2026-11-29T18:25:25.000Z"
+      },
+      {
+        "title": "Google DeepMind chief: recent leap in AI capabilities is from self-improvement",
+        "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+        "points": 24,
+        "comments": 5,
+        "created_at": "2026-11-29T15:19:14.000Z"
+      },
+      {
         "title": "Crowdsourcing AI Agents to Solve P Equals NP",
         "url": "https://pequalnp.com/pnp",
-        "points": 54,
-        "comments": 41,
+        "points": 92,
+        "comments": 87,
         "created_at": "2026-11-29T13:43:04.000Z"
-      },
-      {
-        "title": "DeepMind chief says recent leap in AI capabilities is from self-improvement",
-        "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
-        "points": 14,
-        "comments": 1,
-        "created_at": "2026-11-29T05:24:19.000Z"
-      },
-      {
-        "title": "Human tutors beat AI at difficult maths teaching",
-        "url": "https://www.bbc.com/news/articles/c6pw47q19kngo",
-        "points": 11,
-        "comments": 3,
-        "created_at": "2026-11-29T05:08:00.000Z"
-      },
-      {
-        "title": "Code-driven AI illustrations more useful than images from dedicated image models",
-        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-        "points": 11,
-        "comments": 0,
-        "created_at": "2026-11-29T04:54:01.000Z"
-      },
-      {
-        "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
-        "url": "https://news.ycombinator.com/item?id=50685061",
-        "points": 36,
-        "comments": 45,
-        "created_at": "2026-11-29T04:43:45.000Z"
       }
     ],
     "vibeCoding": [
@@ -138,6 +138,20 @@
     ],
     "progDb": [
       {
+        "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+        "url": "https://arxiv.org/abs/2611.27425",
+        "points": 182,
+        "comments": 67,
+        "created_at": "2026-11-29T17:12:02.000Z"
+      },
+      {
+        "title": "Ask HN: Why bother with new programming languages?",
+        "url": "https://news.ycombinator.com/item?id=50684981",
+        "points": 12,
+        "comments": 16,
+        "created_at": "2026-11-29T04:23:06.000Z"
+      },
+      {
         "title": "The need for a formally verifiable mainstream programming language",
         "url": "https://blainehansen.me/post/mainstream-verifiable-language/",
         "points": 343,
@@ -147,7 +161,7 @@
       {
         "title": "Ask HN: Am I the only one whose AI hype is cooling down a lot?",
         "url": "https://news.ycombinator.com/item?id=50633601",
-        "points": 38,
+        "points": 39,
         "comments": 28,
         "created_at": "2026-11-24T19:51:01.000Z"
       },
@@ -157,20 +171,6 @@
         "points": 209,
         "comments": 97,
         "created_at": "2026-11-21T02:40:39.000Z"
-      },
-      {
-        "title": "Show HN: Watch weight-space programming in action with WebGPU",
-        "url": "https://tabbyml.github.io/weight-space-playground/",
-        "points": 40,
-        "comments": 6,
-        "created_at": "2026-11-19T15:32:47.000Z"
-      },
-      {
-        "title": "Unit-testing in the Ü programming language",
-        "url": "https://panzerschrek.github.io/U-00DC-Sprache-site/2026/11/18/unit-testing.html",
-        "points": 14,
-        "comments": 3,
-        "created_at": "2026-11-19T12:34:54.000Z"
       }
     ]
   }
