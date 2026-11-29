@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-11-28T23:23:36.770Z",
+  "updatedAt": "2026-11-29T15:06:25.061Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 17.2,
-      "humidity": 53,
-      "wind_kph": 0.8,
-      "weather_code": 3,
-      "weather_desc": "Overcast"
+      "temp_c": 14.9,
+      "humidity": 90,
+      "wind_kph": 7.9,
+      "weather_code": 2,
+      "weather_desc": "Partly cloudy"
     },
     "tomorrow": {
       "date": "2026-11-30",
-      "temp_max_c": 20.8,
-      "temp_min_c": 10.2,
-      "humidity_max": 93,
-      "humidity_min": 44,
-      "wind_kph": 14.6,
-      "weather_code": 80,
-      "weather_desc": "Slight rain showers"
+      "temp_max_c": 20.9,
+      "temp_min_c": 9.7,
+      "humidity_max": 92,
+      "humidity_min": 36,
+      "wind_kph": 17.6,
+      "weather_code": 3,
+      "weather_desc": "Overcast"
     }
   },
   "metals": {
-    "goldUSD": 3653.96,
+    "goldUSD": 3653.65,
     "oilUSD": 79,
-    "updatedAt": "2026-11-28T23:23:36.770Z",
-    "gold24KUSD": 117.48,
-    "gold21KUSD": 102.79,
-    "gold18KUSD": 88.11,
-    "gold24KJD": 83.29,
-    "gold21KJD": 72.88,
-    "gold18KJD": 62.47
+    "updatedAt": "2026-11-29T15:06:25.061Z",
+    "gold24KUSD": 117.47,
+    "gold21KUSD": 102.78,
+    "gold18KUSD": 88.1,
+    "gold24KJD": 83.28,
+    "gold21KJD": 72.87,
+    "gold18KJD": 62.46
   },
   "exchange": {
     "JOD": 0.709
   },
   "prayer": {
-    "fajr": "06:05",
+    "fajr": "06:06",
     "maghrib": "17:32",
-    "date": "28 Nov 2028"
+    "date": "29 Nov 2029"
   },
   "events": [
     {
@@ -64,39 +64,39 @@
   "news": {
     "ai": [
       {
-        "title": "Show HN: I made a tiny live replica of SFO",
-        "url": "https://tinysfo.com/",
-        "points": 182,
-        "comments": 70,
-        "created_at": "2026-11-28T20:19:37.000Z"
+        "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+        "url": "https://pequalnp.com/pnp",
+        "points": 54,
+        "comments": 41,
+        "created_at": "2026-11-29T13:43:04.000Z"
       },
       {
-        "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
-        "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
-        "points": 32,
-        "comments": 4,
-        "created_at": "2026-11-28T20:10:36.000Z"
+        "title": "DeepMind chief says recent leap in AI capabilities is from self-improvement",
+        "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+        "points": 14,
+        "comments": 1,
+        "created_at": "2026-11-29T05:24:19.000Z"
       },
       {
-        "title": "If AI takes every job who will buy things?",
-        "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
-        "points": 48,
-        "comments": 157,
-        "created_at": "2026-11-28T16:09:11.000Z"
+        "title": "Human tutors beat AI at difficult maths teaching",
+        "url": "https://www.bbc.com/news/articles/c6pw47q19kngo",
+        "points": 11,
+        "comments": 3,
+        "created_at": "2026-11-29T05:08:00.000Z"
       },
       {
-        "title": "AI Isn't That Dangerous",
-        "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
-        "points": 57,
-        "comments": 71,
-        "created_at": "2026-11-28T14:42:41.000Z"
+        "title": "Code-driven AI illustrations more useful than images from dedicated image models",
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+        "points": 11,
+        "comments": 0,
+        "created_at": "2026-11-29T04:54:01.000Z"
       },
       {
-        "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-        "url": "https://github.com/RiccardoSottini/AffrescoUI",
-        "points": 88,
-        "comments": 72,
-        "created_at": "2026-11-28T14:09:39.000Z"
+        "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
+        "url": "https://news.ycombinator.com/item?id=50685061",
+        "points": 36,
+        "comments": 45,
+        "created_at": "2026-11-29T04:43:45.000Z"
       }
     ],
     "vibeCoding": [
@@ -140,8 +140,8 @@
       {
         "title": "The need for a formally verifiable mainstream programming language",
         "url": "https://blainehansen.me/post/mainstream-verifiable-language/",
-        "points": 339,
-        "comments": 314,
+        "points": 343,
+        "comments": 320,
         "created_at": "2026-11-27T05:22:06.000Z"
       },
       {
