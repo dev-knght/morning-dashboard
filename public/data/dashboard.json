@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-11-29T23:43:01.778Z",
+  "updatedAt": "2026-11-30T18:26:24.779Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 14.9,
-      "humidity": 90,
-      "wind_kph": 7.9,
-      "weather_code": 2,
-      "weather_desc": "Partly cloudy"
+      "temp_c": 15.5,
+      "humidity": 68,
+      "wind_kph": 3.2,
+      "weather_code": 61,
+      "weather_desc": "Slight rain"
     },
     "tomorrow": {
-      "date": "2026-11-30",
-      "temp_max_c": 20.9,
-      "temp_min_c": 9.7,
-      "humidity_max": 92,
-      "humidity_min": 36,
-      "wind_kph": 17.6,
-      "weather_code": 3,
-      "weather_desc": "Overcast"
+      "date": "2026-12-01",
+      "temp_max_c": 16.7,
+      "temp_min_c": 9.4,
+      "humidity_max": 96,
+      "humidity_min": 48,
+      "wind_kph": 14.8,
+      "weather_code": 80,
+      "weather_desc": "Slight rain showers"
     }
   },
   "metals": {
-    "goldUSD": 3653.65,
+    "goldUSD": 3693.61,
     "oilUSD": 79,
-    "updatedAt": "2026-11-29T23:43:01.778Z",
-    "gold24KUSD": 117.47,
-    "gold21KUSD": 102.78,
-    "gold18KUSD": 88.1,
-    "gold24KJD": 83.28,
-    "gold21KJD": 72.87,
-    "gold18KJD": 62.46
+    "updatedAt": "2026-11-30T18:26:24.779Z",
+    "gold24KUSD": 118.75,
+    "gold21KUSD": 103.91,
+    "gold18KUSD": 89.06,
+    "gold24KJD": 84.2,
+    "gold21KJD": 73.67,
+    "gold18KJD": 63.15
   },
   "exchange": {
     "JOD": 0.709
@@ -37,7 +37,7 @@
   "prayer": {
     "fajr": "06:06",
     "maghrib": "17:32",
-    "date": "29 Nov 2029"
+    "date": "30 Nov 2030"
   },
   "events": [
     {
@@ -64,39 +64,39 @@
   "news": {
     "ai": [
       {
-        "title": "Vercel applies for .vercel TLD in ICANN 2026 – the namespace for AI slop begins",
-        "url": "https://ntlddata.com/applications/applicant/vercel-inc",
-        "points": 13,
+        "title": "No WiFi on British Airways today cause their SSL certificate expired 4 days ago",
+        "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
+        "points": 11,
+        "comments": 1,
+        "created_at": "2026-11-30T18:13:02.000Z"
+      },
+      {
+        "title": "Compare AI models side by side in a spreadsheet format",
+        "url": "https://gentable.ai/",
+        "points": 17,
         "comments": 3,
-        "created_at": "2026-11-29T18:49:21.000Z"
+        "created_at": "2026-11-30T17:47:14.000Z"
       },
       {
-        "title": "Show HN: Flat fee inference limited by speed, not tokens",
-        "url": "https://wideband.dev/app?promo=HACKERNEWS",
-        "points": 24,
-        "comments": 23,
-        "created_at": "2026-11-29T18:35:17.000Z"
+        "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+        "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+        "points": 41,
+        "comments": 55,
+        "created_at": "2026-11-30T17:23:22.000Z"
       },
       {
-        "title": "Advertisement urging end of US Military aid to Israel dropped by NBC",
-        "url": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports",
-        "points": 16,
-        "comments": 0,
-        "created_at": "2026-11-29T18:25:25.000Z"
+        "title": "Show HN: Local Bakery: Local AI video generator for open and cloud AI models",
+        "url": "https://localbakery.co",
+        "points": 17,
+        "comments": 3,
+        "created_at": "2026-11-30T15:30:36.000Z"
       },
       {
-        "title": "Google DeepMind chief: recent leap in AI capabilities is from self-improvement",
-        "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
-        "points": 24,
-        "comments": 5,
-        "created_at": "2026-11-29T15:19:14.000Z"
-      },
-      {
-        "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-        "url": "https://pequalnp.com/pnp",
-        "points": 92,
-        "comments": 87,
-        "created_at": "2026-11-29T13:43:04.000Z"
+        "title": "AI is Now Smarter than Me",
+        "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+        "points": 80,
+        "comments": 61,
+        "created_at": "2026-11-30T12:56:40.000Z"
       }
     ],
     "vibeCoding": [
@@ -140,28 +140,28 @@
       {
         "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
         "url": "https://arxiv.org/abs/2611.27425",
-        "points": 182,
-        "comments": 67,
+        "points": 251,
+        "comments": 78,
         "created_at": "2026-11-29T17:12:02.000Z"
       },
       {
         "title": "Ask HN: Why bother with new programming languages?",
         "url": "https://news.ycombinator.com/item?id=50684981",
-        "points": 12,
-        "comments": 16,
+        "points": 14,
+        "comments": 20,
         "created_at": "2026-11-29T04:23:06.000Z"
       },
       {
         "title": "The need for a formally verifiable mainstream programming language",
         "url": "https://blainehansen.me/post/mainstream-verifiable-language/",
         "points": 343,
-        "comments": 320,
+        "comments": 322,
         "created_at": "2026-11-27T05:22:06.000Z"
       },
       {
         "title": "Ask HN: Am I the only one whose AI hype is cooling down a lot?",
         "url": "https://news.ycombinator.com/item?id=50633601",
-        "points": 39,
+        "points": 40,
         "comments": 28,
         "created_at": "2026-11-24T19:51:01.000Z"
       },
