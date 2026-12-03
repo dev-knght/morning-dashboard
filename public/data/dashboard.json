@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-02T01:17:55.054Z",
+  "updatedAt": "2026-12-03T06:18:20.229Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 15.5,
-      "humidity": 68,
-      "wind_kph": 3.2,
-      "weather_code": 61,
-      "weather_desc": "Slight rain"
+      "temp_c": 11.2,
+      "humidity": 92,
+      "wind_kph": 16.5,
+      "weather_code": 80,
+      "weather_desc": "Slight rain showers"
     },
     "tomorrow": {
-      "date": "2026-12-01",
-      "temp_max_c": 16.7,
-      "temp_min_c": 9.4,
+      "date": "2026-12-04",
+      "temp_max_c": 12.2,
+      "temp_min_c": 9.8,
       "humidity_max": 96,
-      "humidity_min": 48,
-      "wind_kph": 14.8,
+      "humidity_min": 82,
+      "wind_kph": 21.1,
       "weather_code": 80,
       "weather_desc": "Slight rain showers"
     }
   },
   "metals": {
-    "goldUSD": 3596.68,
+    "goldUSD": 3643.06,
     "oilUSD": 79,
-    "updatedAt": "2026-12-02T01:17:55.054Z",
-    "gold24KUSD": 115.64,
-    "gold21KUSD": 101.18,
-    "gold18KUSD": 86.73,
-    "gold24KJD": 81.99,
-    "gold21KJD": 71.74,
-    "gold18KJD": 61.49
+    "updatedAt": "2026-12-03T06:18:20.229Z",
+    "gold24KUSD": 117.13,
+    "gold21KUSD": 102.49,
+    "gold18KUSD": 87.85,
+    "gold24KJD": 83.04,
+    "gold21KJD": 72.66,
+    "gold18KJD": 62.28
   },
   "exchange": {
     "JOD": 0.709
@@ -37,7 +37,7 @@
   "prayer": {
     "fajr": "05:08",
     "maghrib": "16:32",
-    "date": "02 Dec 2002"
+    "date": "03 Dec 2003"
   },
   "events": [
     {
@@ -64,39 +64,39 @@
   "news": {
     "ai": [
       {
-        "title": "iOS 27.3 Cuts Siri AI Daily Usage Limits by Up to 94%, Even with iCloud+",
-        "url": "https://www.macobserver.com/news/ios-27-3-cuts-siri-ai-daily-usage-limits-by-up-to-94-even-with-icloud/",
-        "points": 21,
-        "comments": 5,
-        "created_at": "2026-12-01T22:28:49.000Z"
+        "title": "Sanders Declares a National Emergency on AI",
+        "url": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/",
+        "points": 43,
+        "comments": 30,
+        "created_at": "2026-12-03T01:34:12.000Z"
       },
       {
-        "title": "How to dehumanize AI chatbots",
-        "url": "https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots",
-        "points": 20,
-        "comments": 53,
-        "created_at": "2026-12-01T22:23:17.000Z"
+        "title": "Iran threatens to attack AI data centers; US residents send facility addresses",
+        "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
+        "points": 33,
+        "comments": 15,
+        "created_at": "2026-12-03T00:23:12.000Z"
       },
       {
-        "title": "Character.AI to auction chats from 2.1M minors’ accounts, 42 AGs sue to stop it",
-        "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/",
-        "points": 28,
-        "comments": 2,
-        "created_at": "2026-12-01T21:20:50.000Z"
+        "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+        "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+        "points": 639,
+        "comments": 148,
+        "created_at": "2026-12-02T21:26:00.000Z"
       },
       {
-        "title": "MSFT AI CEO: Anthropic's efforts to protect Claude's feelings 'dangerous'",
-        "url": "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
-        "points": 16,
-        "comments": 10,
-        "created_at": "2026-12-01T18:58:28.000Z"
+        "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+        "url": "https://therightsmonster.org/",
+        "points": 37,
+        "comments": 42,
+        "created_at": "2026-12-02T20:55:39.000Z"
       },
       {
-        "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-        "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-        "points": 65,
-        "comments": 25,
-        "created_at": "2026-12-01T18:05:55.000Z"
+        "title": "Artists are quitting Instagram and Facebook over fears AI will steal their work",
+        "url": "https://www.cnn.com/2026/11/26/tech/artists-meta-ai-slop-instagram-facebook",
+        "points": 42,
+        "comments": 13,
+        "created_at": "2026-12-02T18:33:38.000Z"
       }
     ],
     "vibeCoding": [
@@ -138,39 +138,39 @@
     ],
     "progDb": [
       {
+        "title": "Ask HN: Should kids today learn programming or jump to directing agents",
+        "url": "https://news.ycombinator.com/item?id=50734479",
+        "points": 29,
+        "comments": 36,
+        "created_at": "2026-12-02T19:26:07.000Z"
+      },
+      {
+        "title": "Truss: A programming language optimized for agent-written software",
+        "url": "https://github.com/finiteloop/truss",
+        "points": 118,
+        "comments": 84,
+        "created_at": "2026-12-02T18:51:35.000Z"
+      },
+      {
+        "title": "Show HN: Code like a Viking (Hávamál programming language)",
+        "url": "https://joisig.com/code-like-a-viking",
+        "points": 56,
+        "comments": 15,
+        "created_at": "2026-12-02T10:27:45.000Z"
+      },
+      {
         "title": "The Theory Was Mine: Naur's \"Programming as Theory Building\", 40 Years On",
         "url": "https://mauriziosantamicone.substack.com/p/the-theory-was-mine",
         "points": 11,
-        "comments": 1,
+        "comments": 2,
         "created_at": "2026-12-01T18:35:10.000Z"
       },
       {
         "title": "History of John Backus's functional programming project",
         "url": "https://softwarepreservation.computerhistory.org/FP/",
-        "points": 18,
+        "points": 19,
         "comments": 1,
         "created_at": "2026-11-30T19:39:10.000Z"
-      },
-      {
-        "title": "Truss: A programming language designed for agent-written software",
-        "url": "https://github.com/finiteloop/truss",
-        "points": 11,
-        "comments": 0,
-        "created_at": "2026-11-30T14:12:31.000Z"
-      },
-      {
-        "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-        "url": "https://arxiv.org/abs/2611.27425",
-        "points": 256,
-        "comments": 84,
-        "created_at": "2026-11-29T17:12:02.000Z"
-      },
-      {
-        "title": "Ask HN: Why bother with new programming languages?",
-        "url": "https://news.ycombinator.com/item?id=50684981",
-        "points": 16,
-        "comments": 21,
-        "created_at": "2026-11-29T04:23:06.000Z"
       }
     ]
   }
