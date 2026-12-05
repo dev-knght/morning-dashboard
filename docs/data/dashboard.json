@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-05T15:14:38.624Z",
+  "updatedAt": "2026-12-05T23:51:02.061Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 10,
-      "humidity": 95,
-      "wind_kph": 8,
+      "temp_c": 6.2,
+      "humidity": 93,
+      "wind_kph": 4.6,
       "weather_code": 2,
       "weather_desc": "Partly cloudy"
     },
     "tomorrow": {
-      "date": "2026-12-06",
-      "temp_max_c": 12.6,
-      "temp_min_c": 6.4,
+      "date": "2026-12-07",
+      "temp_max_c": 10.6,
+      "temp_min_c": 6.9,
       "humidity_max": 97,
-      "humidity_min": 70,
-      "wind_kph": 25.8,
-      "weather_code": 61,
-      "weather_desc": "Slight rain"
+      "humidity_min": 77,
+      "wind_kph": 37.2,
+      "weather_code": 80,
+      "weather_desc": "Slight rain showers"
     }
   },
   "metals": {
     "goldUSD": 3795.1,
     "oilUSD": 79,
-    "updatedAt": "2026-12-05T15:14:38.624Z",
+    "updatedAt": "2026-12-05T23:51:02.061Z",
     "gold24KUSD": 122.02,
     "gold21KUSD": 106.76,
     "gold18KUSD": 91.51,
@@ -64,47 +64,54 @@
   "news": {
     "ai": [
       {
-        "title": "OpenAI growth stalls, reigniting fears about the AI boom",
-        "url": "https://www.latimes.com/business/story/2026-12-04/openai-growth-stalls-reigniting-fears-about-ai-boom",
-        "points": 11,
-        "comments": 0,
-        "created_at": "2026-12-05T04:22:13.000Z"
+        "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+        "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+        "points": 122,
+        "comments": 36,
+        "created_at": "2026-12-05T21:20:56.000Z"
       },
       {
-        "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
-        "points": 12,
+        "title": "AI is to academic research what the tractor was to farming",
+        "url": "https://lemire.me/blog/2026/12/05/smaller-teams-will-win/",
+        "points": 16,
         "comments": 2,
-        "created_at": "2026-12-05T04:02:45.000Z"
+        "created_at": "2026-12-05T19:11:37.000Z"
       },
       {
-        "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-        "url": "https://andonlabs.com/evals/mmm-bench",
-        "points": 196,
-        "comments": 118,
-        "created_at": "2026-12-05T01:02:50.000Z"
+        "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+        "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
+        "points": 55,
+        "comments": 5,
+        "created_at": "2026-12-05T17:04:27.000Z"
       },
       {
-        "title": "Port your codebase to Rust with AI coding agents",
-        "url": "https://github.com/erkamyaman/rust-anything",
-        "points": 12,
+        "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+        "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+        "points": 77,
+        "comments": 11,
+        "created_at": "2026-12-05T15:34:07.000Z"
+      },
+      {
+        "title": "AI data centers are paying up to 20x more than homebuilders for land",
+        "url": "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
+        "points": 30,
         "comments": 2,
-        "created_at": "2026-12-04T22:30:07.000Z"
-      },
-      {
-        "title": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
-        "url": "https://superdurable.io/",
-        "points": 13,
-        "comments": 10,
-        "created_at": "2026-12-04T21:39:40.000Z"
+        "created_at": "2026-12-05T15:23:40.000Z"
       }
     ],
     "vibeCoding": [
       {
+        "title": "Mistral Vibe: The coding agent for chonky codebases",
+        "url": "https://mistral.ai/products/vibe/",
+        "points": 295,
+        "comments": 109,
+        "created_at": "2026-12-05T15:38:36.000Z"
+      },
+      {
         "title": "The spectrum between coding and vibe coding",
         "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-        "points": 223,
-        "comments": 126,
+        "points": 234,
+        "comments": 130,
         "created_at": "2026-12-04T16:33:53.000Z"
       },
       {
@@ -127,29 +134,29 @@
         "points": 14,
         "comments": 2,
         "created_at": "2026-11-25T15:12:37.000Z"
-      },
-      {
-        "title": "Treasury CIO is too busy vibecoding instead of doing his job #147",
-        "url": "https://github.com/samcorcos/legatum/issues/147",
-        "points": 154,
-        "comments": 51,
-        "created_at": "2026-11-25T04:56:36.000Z"
       }
     ],
     "progDb": [
       {
         "title": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
         "url": "https://superdurable.io/",
-        "points": 13,
-        "comments": 10,
+        "points": 14,
+        "comments": 12,
         "created_at": "2026-12-04T21:39:40.000Z"
       },
       {
         "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
         "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-        "points": 31,
-        "comments": 5,
+        "points": 33,
+        "comments": 7,
         "created_at": "2026-12-04T01:36:36.000Z"
+      },
+      {
+        "title": "Proof-oriented programming in Verus vs. Lean",
+        "url": "https://willcrichton.net/notes/verus-lean-bitset/",
+        "points": 24,
+        "comments": 2,
+        "created_at": "2026-12-03T09:42:09.000Z"
       },
       {
         "title": "Ask HN: Should kids today learn programming or jump to directing agents",
@@ -164,13 +171,6 @@
         "points": 130,
         "comments": 105,
         "created_at": "2026-12-02T18:51:35.000Z"
-      },
-      {
-        "title": "Show HN: Code like a Viking (Hávamál programming language)",
-        "url": "https://joisig.com/code-like-a-viking",
-        "points": 58,
-        "comments": 15,
-        "created_at": "2026-12-02T10:27:45.000Z"
       }
     ]
   }
