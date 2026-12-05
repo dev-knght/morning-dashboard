@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-04T09:30:01.081Z",
+  "updatedAt": "2026-12-05T00:38:42.243Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 11.6,
-      "humidity": 92,
-      "wind_kph": 5.8,
-      "weather_code": 61,
-      "weather_desc": "Slight rain"
+      "temp_c": 9.6,
+      "humidity": 89,
+      "wind_kph": 7.7,
+      "weather_code": 2,
+      "weather_desc": "Partly cloudy"
     },
     "tomorrow": {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "temp_max_c": 12.6,
-      "temp_min_c": 7.9,
-      "humidity_max": 93,
-      "humidity_min": 76,
-      "wind_kph": 17.5,
-      "weather_code": 3,
-      "weather_desc": "Overcast"
+      "temp_min_c": 6.3,
+      "humidity_max": 95,
+      "humidity_min": 68,
+      "wind_kph": 27.7,
+      "weather_code": 61,
+      "weather_desc": "Slight rain"
     }
   },
   "metals": {
-    "goldUSD": 3728.7,
+    "goldUSD": 3795.1,
     "oilUSD": 79,
-    "updatedAt": "2026-12-04T09:30:01.081Z",
-    "gold24KUSD": 119.88,
-    "gold21KUSD": 104.9,
-    "gold18KUSD": 89.91,
-    "gold24KJD": 85,
-    "gold21KJD": 74.37,
-    "gold18KJD": 63.75
+    "updatedAt": "2026-12-05T00:38:42.243Z",
+    "gold24KUSD": 122.02,
+    "gold21KUSD": 106.76,
+    "gold18KUSD": 91.51,
+    "gold24KJD": 86.51,
+    "gold21KJD": 75.7,
+    "gold18KJD": 64.88
   },
   "exchange": {
     "JOD": 0.709
@@ -37,7 +37,7 @@
   "prayer": {
     "fajr": "05:10",
     "maghrib": "16:32",
-    "date": "04 Dec 2004"
+    "date": "05 Dec 2005"
   },
   "events": [
     {
@@ -64,42 +64,49 @@
   "news": {
     "ai": [
       {
-        "title": "Intellectual Debt After Generative AI",
-        "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-        "points": 118,
-        "comments": 73,
-        "created_at": "2026-12-04T07:24:44.000Z"
+        "title": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
+        "url": "https://superdurable.io/",
+        "points": 13,
+        "comments": 9,
+        "created_at": "2026-12-04T21:39:40.000Z"
       },
       {
-        "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-        "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-        "points": 187,
-        "comments": 169,
-        "created_at": "2026-12-04T04:14:12.000Z"
+        "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+        "url": "https://offlaneai.com/",
+        "points": 21,
+        "comments": 11,
+        "created_at": "2026-12-04T20:58:12.000Z"
       },
       {
-        "title": "Qwen4-35B-A3B",
-        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-        "points": 676,
-        "comments": 146,
-        "created_at": "2026-12-04T02:12:12.000Z"
+        "title": "AI may not be a bubble. But the way we're financing it might be",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html",
+        "points": 20,
+        "comments": 4,
+        "created_at": "2026-12-04T20:23:20.000Z"
       },
       {
-        "title": "I quit big tech to build with AI",
-        "url": "https://drawsolve.com/blog/building-with-ai",
-        "points": 573,
-        "comments": 273,
-        "created_at": "2026-12-04T00:55:48.000Z"
+        "title": "Who is accountable for the acts of AI systems?",
+        "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+        "points": 42,
+        "comments": 61,
+        "created_at": "2026-12-04T19:20:57.000Z"
       },
       {
-        "title": "Why Salesforce stopped reporting AI revenue",
-        "url": "https://www.semafor.com/article/12/03/2026/why-salesforce-stopped-reporting-ai-revenue",
-        "points": 11,
-        "comments": 3,
-        "created_at": "2026-12-03T23:49:30.000Z"
+        "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
+        "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+        "points": 39,
+        "comments": 25,
+        "created_at": "2026-12-04T18:44:07.000Z"
       }
     ],
     "vibeCoding": [
+      {
+        "title": "The spectrum between coding and vibe coding",
+        "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+        "points": 134,
+        "comments": 86,
+        "created_at": "2026-12-04T16:33:53.000Z"
+      },
       {
         "title": "Treasury CIO Is Vibe Coding a Civilization Clone During Treasury Department Hack",
         "url": "https://www.404media.co/sam-corcos-legatum-treasury-cio-is-vibe-coding-a-civilization-clone-during-treasury-department-hack/",
@@ -127,35 +134,35 @@
         "points": 154,
         "comments": 51,
         "created_at": "2026-11-25T04:56:36.000Z"
-      },
-      {
-        "title": "Vibecoding an inference chip",
-        "url": "https://ankitg.me/blog/vibecoding-inference-chip/",
-        "points": 180,
-        "comments": 80,
-        "created_at": "2026-11-20T18:15:16.000Z"
       }
     ],
     "progDb": [
       {
+        "title": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
+        "url": "https://superdurable.io/",
+        "points": 13,
+        "comments": 9,
+        "created_at": "2026-12-04T21:39:40.000Z"
+      },
+      {
         "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
         "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-        "points": 20,
+        "points": 29,
         "comments": 4,
         "created_at": "2026-12-04T01:36:36.000Z"
       },
       {
         "title": "Ask HN: Should kids today learn programming or jump to directing agents",
         "url": "https://news.ycombinator.com/item?id=50734479",
-        "points": 35,
-        "comments": 45,
+        "points": 39,
+        "comments": 50,
         "created_at": "2026-12-02T19:26:07.000Z"
       },
       {
         "title": "Truss: A programming language optimized for agent-written software",
         "url": "https://github.com/finiteloop/truss",
         "points": 130,
-        "comments": 103,
+        "comments": 104,
         "created_at": "2026-12-02T18:51:35.000Z"
       },
       {
@@ -164,13 +171,6 @@
         "points": 58,
         "comments": 15,
         "created_at": "2026-12-02T10:27:45.000Z"
-      },
-      {
-        "title": "The Theory Was Mine: Naur's \"Programming as Theory Building\", 40 Years On",
-        "url": "https://mauriziosantamicone.substack.com/p/the-theory-was-mine",
-        "points": 11,
-        "comments": 2,
-        "created_at": "2026-12-01T18:35:10.000Z"
       }
     ]
   }
