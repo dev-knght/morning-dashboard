@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-05T00:38:42.243Z",
+  "updatedAt": "2026-12-05T15:14:38.624Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 9.6,
-      "humidity": 89,
-      "wind_kph": 7.7,
+      "temp_c": 10,
+      "humidity": 95,
+      "wind_kph": 8,
       "weather_code": 2,
       "weather_desc": "Partly cloudy"
     },
     "tomorrow": {
       "date": "2026-12-06",
       "temp_max_c": 12.6,
-      "temp_min_c": 6.3,
-      "humidity_max": 95,
-      "humidity_min": 68,
-      "wind_kph": 27.7,
+      "temp_min_c": 6.4,
+      "humidity_max": 97,
+      "humidity_min": 70,
+      "wind_kph": 25.8,
       "weather_code": 61,
       "weather_desc": "Slight rain"
     }
@@ -23,7 +23,7 @@
   "metals": {
     "goldUSD": 3795.1,
     "oilUSD": 79,
-    "updatedAt": "2026-12-05T00:38:42.243Z",
+    "updatedAt": "2026-12-05T15:14:38.624Z",
     "gold24KUSD": 122.02,
     "gold21KUSD": 106.76,
     "gold18KUSD": 91.51,
@@ -64,47 +64,47 @@
   "news": {
     "ai": [
       {
+        "title": "OpenAI growth stalls, reigniting fears about the AI boom",
+        "url": "https://www.latimes.com/business/story/2026-12-04/openai-growth-stalls-reigniting-fears-about-ai-boom",
+        "points": 11,
+        "comments": 0,
+        "created_at": "2026-12-05T04:22:13.000Z"
+      },
+      {
+        "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
+        "points": 12,
+        "comments": 2,
+        "created_at": "2026-12-05T04:02:45.000Z"
+      },
+      {
+        "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+        "url": "https://andonlabs.com/evals/mmm-bench",
+        "points": 196,
+        "comments": 118,
+        "created_at": "2026-12-05T01:02:50.000Z"
+      },
+      {
+        "title": "Port your codebase to Rust with AI coding agents",
+        "url": "https://github.com/erkamyaman/rust-anything",
+        "points": 12,
+        "comments": 2,
+        "created_at": "2026-12-04T22:30:07.000Z"
+      },
+      {
         "title": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
         "url": "https://superdurable.io/",
         "points": 13,
-        "comments": 9,
+        "comments": 10,
         "created_at": "2026-12-04T21:39:40.000Z"
-      },
-      {
-        "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-        "url": "https://offlaneai.com/",
-        "points": 21,
-        "comments": 11,
-        "created_at": "2026-12-04T20:58:12.000Z"
-      },
-      {
-        "title": "AI may not be a bubble. But the way we're financing it might be",
-        "url": "https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html",
-        "points": 20,
-        "comments": 4,
-        "created_at": "2026-12-04T20:23:20.000Z"
-      },
-      {
-        "title": "Who is accountable for the acts of AI systems?",
-        "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
-        "points": 42,
-        "comments": 61,
-        "created_at": "2026-12-04T19:20:57.000Z"
-      },
-      {
-        "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
-        "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-        "points": 39,
-        "comments": 25,
-        "created_at": "2026-12-04T18:44:07.000Z"
       }
     ],
     "vibeCoding": [
       {
         "title": "The spectrum between coding and vibe coding",
         "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-        "points": 134,
-        "comments": 86,
+        "points": 223,
+        "comments": 126,
         "created_at": "2026-12-04T16:33:53.000Z"
       },
       {
@@ -141,20 +141,20 @@
         "title": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
         "url": "https://superdurable.io/",
         "points": 13,
-        "comments": 9,
+        "comments": 10,
         "created_at": "2026-12-04T21:39:40.000Z"
       },
       {
         "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
         "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-        "points": 29,
-        "comments": 4,
+        "points": 31,
+        "comments": 5,
         "created_at": "2026-12-04T01:36:36.000Z"
       },
       {
         "title": "Ask HN: Should kids today learn programming or jump to directing agents",
         "url": "https://news.ycombinator.com/item?id=50734479",
-        "points": 39,
+        "points": 40,
         "comments": 50,
         "created_at": "2026-12-02T19:26:07.000Z"
       },
@@ -162,7 +162,7 @@
         "title": "Truss: A programming language optimized for agent-written software",
         "url": "https://github.com/finiteloop/truss",
         "points": 130,
-        "comments": 104,
+        "comments": 105,
         "created_at": "2026-12-02T18:51:35.000Z"
       },
       {
