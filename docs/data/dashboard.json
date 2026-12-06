@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-05T23:51:02.061Z",
+  "updatedAt": "2026-12-06T15:16:58.304Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 6.2,
-      "humidity": 93,
-      "wind_kph": 4.6,
+      "temp_c": 10.1,
+      "humidity": 89,
+      "wind_kph": 18.4,
       "weather_code": 2,
       "weather_desc": "Partly cloudy"
     },
     "tomorrow": {
       "date": "2026-12-07",
-      "temp_max_c": 10.6,
-      "temp_min_c": 6.9,
+      "temp_max_c": 11.1,
+      "temp_min_c": 7.1,
       "humidity_max": 97,
       "humidity_min": 77,
-      "wind_kph": 37.2,
+      "wind_kph": 36.7,
       "weather_code": 80,
       "weather_desc": "Slight rain showers"
     }
   },
   "metals": {
-    "goldUSD": 3795.1,
+    "goldUSD": 3795.16,
     "oilUSD": 79,
-    "updatedAt": "2026-12-05T23:51:02.061Z",
+    "updatedAt": "2026-12-06T15:16:58.304Z",
     "gold24KUSD": 122.02,
     "gold21KUSD": 106.76,
     "gold18KUSD": 91.51,
@@ -35,9 +35,9 @@
     "JOD": 0.709
   },
   "prayer": {
-    "fajr": "05:10",
+    "fajr": "05:11",
     "maghrib": "16:32",
-    "date": "05 Dec 2005"
+    "date": "06 Dec 2006"
   },
   "events": [
     {
@@ -64,54 +64,54 @@
   "news": {
     "ai": [
       {
-        "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-        "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-        "points": 122,
-        "comments": 36,
-        "created_at": "2026-12-05T21:20:56.000Z"
+        "title": "Ask HN: Are PRs still the right way to review AI written code?",
+        "url": "https://news.ycombinator.com/item?id=50780860",
+        "points": 19,
+        "comments": 22,
+        "created_at": "2026-12-06T04:08:14.000Z"
       },
       {
-        "title": "AI is to academic research what the tractor was to farming",
-        "url": "https://lemire.me/blog/2026/12/05/smaller-teams-will-win/",
-        "points": 16,
+        "title": "Time to Replace the Managers with AI?",
+        "url": "https://openexecutive.ai",
+        "points": 42,
+        "comments": 57,
+        "created_at": "2026-12-06T03:58:28.000Z"
+      },
+      {
+        "title": "Chinese hackers used AI to breach US Government systems including FBI, CIA",
+        "url": "https://www.independent.co.uk/news/world/americas/chinese-hackers-cia-fbi-trump-b3097150.html",
+        "points": 11,
         "comments": 2,
-        "created_at": "2026-12-05T19:11:37.000Z"
+        "created_at": "2026-12-06T03:39:30.000Z"
       },
       {
-        "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
-        "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
-        "points": 55,
-        "comments": 5,
-        "created_at": "2026-12-05T17:04:27.000Z"
+        "title": "Effective Altruism Is Too Tied to the AI Industry to Stop It",
+        "url": "https://ai-frontiers.org/articles/effective-altruism-is-too-tied-to-the-ai-industry-to-stop-it",
+        "points": 15,
+        "comments": 4,
+        "created_at": "2026-12-06T02:26:00.000Z"
       },
       {
-        "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
-        "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
-        "points": 77,
-        "comments": 11,
-        "created_at": "2026-12-05T15:34:07.000Z"
-      },
-      {
-        "title": "AI data centers are paying up to 20x more than homebuilders for land",
-        "url": "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
-        "points": 30,
+        "title": "Six Experts on Reclaiming AI for the Public Good",
+        "url": "https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/",
+        "points": 21,
         "comments": 2,
-        "created_at": "2026-12-05T15:23:40.000Z"
+        "created_at": "2026-12-06T02:04:16.000Z"
       }
     ],
     "vibeCoding": [
       {
         "title": "Mistral Vibe: The coding agent for chonky codebases",
         "url": "https://mistral.ai/products/vibe/",
-        "points": 295,
-        "comments": 109,
+        "points": 454,
+        "comments": 152,
         "created_at": "2026-12-05T15:38:36.000Z"
       },
       {
         "title": "The spectrum between coding and vibe coding",
         "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-        "points": 234,
-        "comments": 130,
+        "points": 236,
+        "comments": 136,
         "created_at": "2026-12-04T16:33:53.000Z"
       },
       {
@@ -147,15 +147,15 @@
       {
         "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
         "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-        "points": 33,
-        "comments": 7,
+        "points": 157,
+        "comments": 51,
         "created_at": "2026-12-04T01:36:36.000Z"
       },
       {
         "title": "Proof-oriented programming in Verus vs. Lean",
         "url": "https://willcrichton.net/notes/verus-lean-bitset/",
-        "points": 24,
-        "comments": 2,
+        "points": 58,
+        "comments": 19,
         "created_at": "2026-12-03T09:42:09.000Z"
       },
       {
@@ -169,7 +169,7 @@
         "title": "Truss: A programming language optimized for agent-written software",
         "url": "https://github.com/finiteloop/truss",
         "points": 130,
-        "comments": 105,
+        "comments": 106,
         "created_at": "2026-12-02T18:51:35.000Z"
       }
     ]
