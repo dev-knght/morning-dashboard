@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-06T23:56:43.853Z",
+  "updatedAt": "2026-12-07T18:31:39.717Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 9.9,
-      "humidity": 95,
-      "wind_kph": 24.5,
+      "temp_c": 7.9,
+      "humidity": 96,
+      "wind_kph": 27.5,
       "weather_code": 80,
       "weather_desc": "Slight rain showers"
     },
     "tomorrow": {
       "date": "2026-12-08",
-      "temp_max_c": 8.9,
-      "temp_min_c": 4,
+      "temp_max_c": 9.1,
+      "temp_min_c": 4.1,
       "humidity_max": 97,
-      "humidity_min": 50,
-      "wind_kph": 29,
+      "humidity_min": 48,
+      "wind_kph": 29.4,
       "weather_code": 80,
       "weather_desc": "Slight rain showers"
     }
   },
   "metals": {
-    "goldUSD": 3795.16,
+    "goldUSD": 3809.96,
     "oilUSD": 79,
-    "updatedAt": "2026-12-06T23:56:43.853Z",
-    "gold24KUSD": 122.02,
-    "gold21KUSD": 106.76,
-    "gold18KUSD": 91.51,
-    "gold24KJD": 86.51,
-    "gold21KJD": 75.7,
-    "gold18KJD": 64.88
+    "updatedAt": "2026-12-07T18:31:39.717Z",
+    "gold24KUSD": 122.49,
+    "gold21KUSD": 107.18,
+    "gold18KUSD": 91.87,
+    "gold24KJD": 86.85,
+    "gold21KJD": 75.99,
+    "gold18KJD": 65.14
   },
   "exchange": {
     "JOD": 0.709
@@ -37,7 +37,7 @@
   "prayer": {
     "fajr": "05:11",
     "maghrib": "16:32",
-    "date": "06 Dec 2006"
+    "date": "07 Dec 2007"
   },
   "events": [
     {
@@ -64,54 +64,61 @@
   "news": {
     "ai": [
       {
-        "title": "StudyBolt – Every AI study tool combined into one platform",
-        "url": "https://studybolt.ai/",
-        "points": 101,
-        "comments": 0,
-        "created_at": "2026-12-06T20:59:31.000Z"
+        "title": "Ask HN: Is Learning a Waste of Time?",
+        "url": "https://news.ycombinator.com/item?id=50797973",
+        "points": 40,
+        "comments": 52,
+        "created_at": "2026-12-07T17:37:36.000Z"
       },
       {
-        "title": "NSA weighing restrictions on AI-powered cryptography work",
-        "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-        "points": 53,
-        "comments": 60,
-        "created_at": "2026-12-06T20:29:13.000Z"
+        "title": "A California lawmaker wants to stop AI from being used to write the state's laws",
+        "url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
+        "points": 19,
+        "comments": 3,
+        "created_at": "2026-12-07T14:40:50.000Z"
       },
       {
-        "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
-        "url": "https://opsh.dev/",
-        "points": 25,
-        "comments": 14,
-        "created_at": "2026-12-06T17:20:26.000Z"
+        "title": "Apple could build an App Store for AI agents",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+        "points": 15,
+        "comments": 5,
+        "created_at": "2026-12-07T09:15:02.000Z"
       },
       {
-        "title": "Editors Should Reject Bad AI-Written Academic Articles Because They're Bad",
-        "url": "https://kevinmunger.substack.com/p/editors-should-reject-bad-ai-written",
-        "points": 12,
-        "comments": 0,
-        "created_at": "2026-12-06T14:30:42.000Z"
+        "title": "Eavesdropping on the NSA – What Are They Telling the AI Labs?",
+        "url": "https://www.oblomovka.com/wp/2026/12/06/eavesdropping-on-the-nsa-what-are-they-telling-the-ai-labs/",
+        "points": 29,
+        "comments": 1,
+        "created_at": "2026-12-07T08:45:33.000Z"
       },
       {
-        "title": "Ask HN: Are PRs still the right way to review AI written code?",
-        "url": "https://news.ycombinator.com/item?id=50780860",
-        "points": 25,
-        "comments": 34,
-        "created_at": "2026-12-06T04:08:14.000Z"
+        "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+        "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+        "points": 210,
+        "comments": 68,
+        "created_at": "2026-12-07T07:08:03.000Z"
       }
     ],
     "vibeCoding": [
       {
+        "title": "They are vibecoding in the field",
+        "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+        "points": 52,
+        "comments": 12,
+        "created_at": "2026-12-07T17:00:54.000Z"
+      },
+      {
         "title": "Mistral Vibe: The coding agent for chonky codebases",
         "url": "https://mistral.ai/products/vibe/",
-        "points": 480,
+        "points": 486,
         "comments": 161,
         "created_at": "2026-12-05T15:38:36.000Z"
       },
       {
         "title": "The spectrum between coding and vibe coding",
         "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-        "points": 238,
-        "comments": 136,
+        "points": 242,
+        "comments": 137,
         "created_at": "2026-12-04T16:33:53.000Z"
       },
       {
@@ -127,50 +134,43 @@
         "points": 19,
         "comments": 2,
         "created_at": "2026-11-25T23:47:19.000Z"
-      },
-      {
-        "title": "Treasury CIO Is Vibe Coding a Civilization Clone During Treasury Department Hack",
-        "url": "https://www.404media.co/sam-corcos-legatum-treasury-cio-is-vibe-coding-a-civilization-clone-during-treasury-department-hack/",
-        "points": 14,
-        "comments": 2,
-        "created_at": "2026-11-25T15:12:37.000Z"
       }
     ],
     "progDb": [
       {
+        "title": "Show HN: WhatUpSF – A web radio app that plays artists performing in SF tonight",
+        "url": "https://www.whatupsf.com/",
+        "points": 12,
+        "comments": 0,
+        "created_at": "2026-12-07T00:32:19.000Z"
+      },
+      {
         "title": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
         "url": "https://superdurable.io/",
-        "points": 14,
+        "points": 15,
         "comments": 12,
         "created_at": "2026-12-04T21:39:40.000Z"
       },
       {
         "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
         "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-        "points": 220,
-        "comments": 80,
+        "points": 259,
+        "comments": 88,
         "created_at": "2026-12-04T01:36:36.000Z"
       },
       {
         "title": "Proof-oriented programming in Verus vs. Lean",
         "url": "https://willcrichton.net/notes/verus-lean-bitset/",
-        "points": 61,
-        "comments": 23,
+        "points": 62,
+        "comments": 24,
         "created_at": "2026-12-03T09:42:09.000Z"
       },
       {
         "title": "Ask HN: Should kids today learn programming or jump to directing agents",
         "url": "https://news.ycombinator.com/item?id=50734479",
-        "points": 40,
-        "comments": 51,
+        "points": 41,
+        "comments": 52,
         "created_at": "2026-12-02T19:26:07.000Z"
-      },
-      {
-        "title": "Truss: A programming language optimized for agent-written software",
-        "url": "https://github.com/finiteloop/truss",
-        "points": 131,
-        "comments": 107,
-        "created_at": "2026-12-02T18:51:35.000Z"
       }
     ]
   }
