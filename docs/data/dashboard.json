@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-07T18:31:39.717Z",
+  "updatedAt": "2026-12-08T17:42:11.110Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 7.9,
-      "humidity": 96,
-      "wind_kph": 27.5,
-      "weather_code": 80,
-      "weather_desc": "Slight rain showers"
+      "temp_c": 5.4,
+      "humidity": 71,
+      "wind_kph": 14.8,
+      "weather_code": 1,
+      "weather_desc": "Mainly clear"
     },
     "tomorrow": {
-      "date": "2026-12-08",
-      "temp_max_c": 9.1,
+      "date": "2026-12-09",
+      "temp_max_c": 9,
       "temp_min_c": 4.1,
-      "humidity_max": 97,
-      "humidity_min": 48,
-      "wind_kph": 29.4,
-      "weather_code": 80,
-      "weather_desc": "Slight rain showers"
+      "humidity_max": 91,
+      "humidity_min": 66,
+      "wind_kph": 15.4,
+      "weather_code": 61,
+      "weather_desc": "Slight rain"
     }
   },
   "metals": {
-    "goldUSD": 3809.96,
+    "goldUSD": 3778.87,
     "oilUSD": 79,
-    "updatedAt": "2026-12-07T18:31:39.717Z",
-    "gold24KUSD": 122.49,
-    "gold21KUSD": 107.18,
-    "gold18KUSD": 91.87,
-    "gold24KJD": 86.85,
-    "gold21KJD": 75.99,
-    "gold18KJD": 65.14
+    "updatedAt": "2026-12-08T17:42:11.110Z",
+    "gold24KUSD": 121.49,
+    "gold21KUSD": 106.31,
+    "gold18KUSD": 91.12,
+    "gold24KJD": 86.14,
+    "gold21KJD": 75.37,
+    "gold18KJD": 64.6
   },
   "exchange": {
     "JOD": 0.709
   },
   "prayer": {
-    "fajr": "05:11",
+    "fajr": "05:12",
     "maghrib": "16:32",
-    "date": "07 Dec 2007"
+    "date": "08 Dec 2008"
   },
   "events": [
     {
@@ -64,61 +64,61 @@
   "news": {
     "ai": [
       {
-        "title": "Ask HN: Is Learning a Waste of Time?",
-        "url": "https://news.ycombinator.com/item?id=50797973",
-        "points": 40,
-        "comments": 52,
-        "created_at": "2026-12-07T17:37:36.000Z"
+        "title": "Ask HN: I'm Burned Out",
+        "url": "https://news.ycombinator.com/item?id=50808749",
+        "points": 130,
+        "comments": 54,
+        "created_at": "2026-12-08T14:25:02.000Z"
       },
       {
-        "title": "A California lawmaker wants to stop AI from being used to write the state's laws",
-        "url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
-        "points": 19,
-        "comments": 3,
-        "created_at": "2026-12-07T14:40:50.000Z"
+        "title": "Ten years ago I asked HN for help",
+        "url": "https://news.ycombinator.com/item?id=50805617",
+        "points": 1142,
+        "comments": 184,
+        "created_at": "2026-12-08T08:17:34.000Z"
       },
       {
-        "title": "Apple could build an App Store for AI agents",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-        "points": 15,
-        "comments": 5,
-        "created_at": "2026-12-07T09:15:02.000Z"
+        "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+        "url": "https://www.nature.com/articles/d41586-026-03994-0",
+        "points": 11,
+        "comments": 0,
+        "created_at": "2026-12-08T02:07:08.000Z"
       },
       {
-        "title": "Eavesdropping on the NSA – What Are They Telling the AI Labs?",
-        "url": "https://www.oblomovka.com/wp/2026/12/06/eavesdropping-on-the-nsa-what-are-they-telling-the-ai-labs/",
-        "points": 29,
-        "comments": 1,
-        "created_at": "2026-12-07T08:45:33.000Z"
+        "title": "AI circular financing, mapped: is there an AI bubble?",
+        "url": "https://ai-circular-economy.com/",
+        "points": 58,
+        "comments": 84,
+        "created_at": "2026-12-08T00:08:07.000Z"
       },
       {
-        "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-        "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-        "points": 210,
-        "comments": 68,
-        "created_at": "2026-12-07T07:08:03.000Z"
+        "title": "Nvidia's deal with Beijing regulators helped Chinese AI labs catch up",
+        "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+        "points": 16,
+        "comments": 0,
+        "created_at": "2026-12-08T00:01:26.000Z"
       }
     ],
     "vibeCoding": [
       {
         "title": "They are vibecoding in the field",
         "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-        "points": 52,
-        "comments": 12,
+        "points": 667,
+        "comments": 353,
         "created_at": "2026-12-07T17:00:54.000Z"
       },
       {
         "title": "Mistral Vibe: The coding agent for chonky codebases",
         "url": "https://mistral.ai/products/vibe/",
-        "points": 486,
-        "comments": 161,
+        "points": 488,
+        "comments": 170,
         "created_at": "2026-12-05T15:38:36.000Z"
       },
       {
         "title": "The spectrum between coding and vibe coding",
         "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
         "points": 242,
-        "comments": 137,
+        "comments": 139,
         "created_at": "2026-12-04T16:33:53.000Z"
       },
       {
@@ -140,7 +140,7 @@
       {
         "title": "Show HN: WhatUpSF – A web radio app that plays artists performing in SF tonight",
         "url": "https://www.whatupsf.com/",
-        "points": 12,
+        "points": 15,
         "comments": 0,
         "created_at": "2026-12-07T00:32:19.000Z"
       },
@@ -154,23 +154,23 @@
       {
         "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
         "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-        "points": 259,
-        "comments": 88,
+        "points": 267,
+        "comments": 89,
         "created_at": "2026-12-04T01:36:36.000Z"
+      },
+      {
+        "title": "Ask HN: Freelance Programmers – Where are you pivoting?",
+        "url": "https://news.ycombinator.com/item?id=50748198",
+        "points": 11,
+        "comments": 14,
+        "created_at": "2026-12-03T16:24:17.000Z"
       },
       {
         "title": "Proof-oriented programming in Verus vs. Lean",
         "url": "https://willcrichton.net/notes/verus-lean-bitset/",
         "points": 62,
-        "comments": 24,
+        "comments": 26,
         "created_at": "2026-12-03T09:42:09.000Z"
-      },
-      {
-        "title": "Ask HN: Should kids today learn programming or jump to directing agents",
-        "url": "https://news.ycombinator.com/item?id=50734479",
-        "points": 41,
-        "comments": 52,
-        "created_at": "2026-12-02T19:26:07.000Z"
       }
     ]
   }
