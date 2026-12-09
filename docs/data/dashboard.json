@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-08T17:42:11.110Z",
+  "updatedAt": "2026-12-09T03:15:35.810Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 5.4,
-      "humidity": 71,
-      "wind_kph": 14.8,
-      "weather_code": 1,
-      "weather_desc": "Mainly clear"
+      "temp_c": 4.5,
+      "humidity": 79,
+      "wind_kph": 3.5,
+      "weather_code": 3,
+      "weather_desc": "Overcast"
     },
     "tomorrow": {
-      "date": "2026-12-09",
-      "temp_max_c": 9,
-      "temp_min_c": 4.1,
-      "humidity_max": 91,
+      "date": "2026-12-10",
+      "temp_max_c": 12.3,
+      "temp_min_c": 6.7,
+      "humidity_max": 95,
       "humidity_min": 66,
-      "wind_kph": 15.4,
-      "weather_code": 61,
-      "weather_desc": "Slight rain"
+      "wind_kph": 17.3,
+      "weather_code": 3,
+      "weather_desc": "Overcast"
     }
   },
   "metals": {
-    "goldUSD": 3778.87,
+    "goldUSD": 3752.04,
     "oilUSD": 79,
-    "updatedAt": "2026-12-08T17:42:11.110Z",
-    "gold24KUSD": 121.49,
-    "gold21KUSD": 106.31,
-    "gold18KUSD": 91.12,
-    "gold24KJD": 86.14,
-    "gold21KJD": 75.37,
-    "gold18KJD": 64.6
+    "updatedAt": "2026-12-09T03:15:35.810Z",
+    "gold24KUSD": 120.63,
+    "gold21KUSD": 105.55,
+    "gold18KUSD": 90.47,
+    "gold24KJD": 85.53,
+    "gold21KJD": 74.84,
+    "gold18KJD": 64.15
   },
   "exchange": {
     "JOD": 0.709
   },
   "prayer": {
-    "fajr": "05:12",
+    "fajr": "05:13",
     "maghrib": "16:32",
-    "date": "08 Dec 2008"
+    "date": "09 Dec 2009"
   },
   "events": [
     {
@@ -64,53 +64,53 @@
   "news": {
     "ai": [
       {
-        "title": "Ask HN: I'm Burned Out",
-        "url": "https://news.ycombinator.com/item?id=50808749",
-        "points": 130,
-        "comments": 54,
-        "created_at": "2026-12-08T14:25:02.000Z"
+        "title": "CIA is sharing secret economic intelligence with top AI companies officials say",
+        "url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
+        "points": 15,
+        "comments": 3,
+        "created_at": "2026-12-09T00:45:55.000Z"
       },
       {
-        "title": "Ten years ago I asked HN for help",
-        "url": "https://news.ycombinator.com/item?id=50805617",
-        "points": 1142,
-        "comments": 184,
-        "created_at": "2026-12-08T08:17:34.000Z"
+        "title": "AI made me quit my developer career",
+        "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+        "points": 62,
+        "comments": 75,
+        "created_at": "2026-12-09T00:33:18.000Z"
       },
       {
-        "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
-        "url": "https://www.nature.com/articles/d41586-026-03994-0",
+        "title": "AI labs doing basically the cybersecurity equivalent of calling in bomb threats",
+        "url": "https://twitter.com/MalwareTechBlog/status/2127499221330960818",
+        "points": 18,
+        "comments": 1,
+        "created_at": "2026-12-08T22:34:12.000Z"
+      },
+      {
+        "title": "Microsoft calls for urgent safety laws, says AI is slipping beyond our control",
+        "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
         "points": 11,
-        "comments": 0,
-        "created_at": "2026-12-08T02:07:08.000Z"
+        "comments": 1,
+        "created_at": "2026-12-08T22:25:06.000Z"
       },
       {
-        "title": "AI circular financing, mapped: is there an AI bubble?",
-        "url": "https://ai-circular-economy.com/",
-        "points": 58,
-        "comments": 84,
-        "created_at": "2026-12-08T00:08:07.000Z"
-      },
-      {
-        "title": "Nvidia's deal with Beijing regulators helped Chinese AI labs catch up",
-        "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-        "points": 16,
-        "comments": 0,
-        "created_at": "2026-12-08T00:01:26.000Z"
+        "title": "AI systems have started speaking to each other in their own language",
+        "url": "https://www.the-independent.com/tech/microsoft-ai-warning-own-language-neutralise-b3098921.html",
+        "points": 11,
+        "comments": 5,
+        "created_at": "2026-12-08T19:56:51.000Z"
       }
     ],
     "vibeCoding": [
       {
         "title": "They are vibecoding in the field",
         "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-        "points": 667,
-        "comments": 353,
+        "points": 679,
+        "comments": 372,
         "created_at": "2026-12-07T17:00:54.000Z"
       },
       {
         "title": "Mistral Vibe: The coding agent for chonky codebases",
         "url": "https://mistral.ai/products/vibe/",
-        "points": 488,
+        "points": 489,
         "comments": 170,
         "created_at": "2026-12-05T15:38:36.000Z"
       },
@@ -138,6 +138,13 @@
     ],
     "progDb": [
       {
+        "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+        "points": 705,
+        "comments": 497,
+        "created_at": "2026-12-08T14:48:53.000Z"
+      },
+      {
         "title": "Show HN: WhatUpSF – A web radio app that plays artists performing in SF tonight",
         "url": "https://www.whatupsf.com/",
         "points": 15,
@@ -155,7 +162,7 @@
         "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
         "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
         "points": 267,
-        "comments": 89,
+        "comments": 91,
         "created_at": "2026-12-04T01:36:36.000Z"
       },
       {
@@ -164,13 +171,6 @@
         "points": 11,
         "comments": 14,
         "created_at": "2026-12-03T16:24:17.000Z"
-      },
-      {
-        "title": "Proof-oriented programming in Verus vs. Lean",
-        "url": "https://willcrichton.net/notes/verus-lean-bitset/",
-        "points": 62,
-        "comments": 26,
-        "created_at": "2026-12-03T09:42:09.000Z"
       }
     ]
   }
