@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-09T19:59:43.105Z",
+  "updatedAt": "2026-12-10T21:58:44.719Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 6.7,
-      "humidity": 93,
-      "wind_kph": 3.2,
-      "weather_code": 3,
-      "weather_desc": "Overcast"
-    },
-    "tomorrow": {
-      "date": "2026-12-10",
-      "temp_max_c": 12,
-      "temp_min_c": 6.2,
-      "humidity_max": 94,
-      "humidity_min": 66,
-      "wind_kph": 16.9,
+      "temp_c": 5.9,
+      "humidity": 90,
+      "wind_kph": 5.7,
       "weather_code": 2,
       "weather_desc": "Partly cloudy"
+    },
+    "tomorrow": {
+      "date": "2026-12-12",
+      "temp_max_c": 14.7,
+      "temp_min_c": 4.8,
+      "humidity_max": 76,
+      "humidity_min": 43,
+      "wind_kph": 26,
+      "weather_code": 3,
+      "weather_desc": "Overcast"
     }
   },
   "metals": {
-    "goldUSD": 3752.04,
+    "goldUSD": 3824.94,
     "oilUSD": 79,
-    "updatedAt": "2026-12-09T19:59:43.105Z",
-    "gold24KUSD": 120.63,
-    "gold21KUSD": 105.55,
-    "gold18KUSD": 90.47,
-    "gold24KJD": 85.53,
-    "gold21KJD": 74.84,
-    "gold18KJD": 64.15
+    "updatedAt": "2026-12-10T21:58:44.719Z",
+    "gold24KUSD": 122.97,
+    "gold21KUSD": 107.6,
+    "gold18KUSD": 92.23,
+    "gold24KJD": 87.19,
+    "gold21KJD": 76.29,
+    "gold18KJD": 65.39
   },
   "exchange": {
     "JOD": 0.709
@@ -37,7 +37,7 @@
   "prayer": {
     "fajr": "05:13",
     "maghrib": "16:32",
-    "date": "09 Dec 2009"
+    "date": "10 Dec 2010"
   },
   "events": [
     {
@@ -64,47 +64,47 @@
   "news": {
     "ai": [
       {
-        "title": "AI's water use is colossal – scientists are now revealing just how big",
-        "url": "https://www.nature.com/articles/d41586-026-04017-8",
-        "points": 44,
-        "comments": 47,
-        "created_at": "2026-12-09T16:43:20.000Z"
-      },
-      {
-        "title": "Musk's AI data center pollution visible from space: 69 turbines, 19x the limit",
-        "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musks-spacexsi-ai-data-center-emitting-so-much-pollution-the-nitrogen-dioxide-plume-is-visible-from-space-69-portable-gas-turbines-emit-19x-the-permitted-rate-mississippi-gas-turbines-were-driving-1-200-kg-per-hour-of-emissions",
-        "points": 18,
+        "title": "Behind the Curtain: Unsafe AI Houses",
+        "url": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices",
+        "points": 13,
         "comments": 2,
-        "created_at": "2026-12-09T16:37:34.000Z"
+        "created_at": "2026-12-10T19:12:12.000Z"
       },
       {
-        "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
-        "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
-        "points": 105,
-        "comments": 153,
-        "created_at": "2026-12-09T14:33:33.000Z"
+        "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+        "url": "https://twitter.com/superalesha/status/2130956967006908910",
+        "points": 149,
+        "comments": 140,
+        "created_at": "2026-12-10T18:59:11.000Z"
       },
       {
-        "title": "Why are we taking AI executives seriously?",
-        "url": "https://news.ycombinator.com/item?id=50822944",
-        "points": 666,
-        "comments": 622,
-        "created_at": "2026-12-09T14:23:33.000Z"
+        "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
+        "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
+        "points": 108,
+        "comments": 72,
+        "created_at": "2026-12-10T18:03:56.000Z"
       },
       {
-        "title": "Show HN: Entity MCP for AI agents – schema, UI, and RLS/FLS, not raw SQL",
-        "url": "https://github.com/yourappspace/yourappspace-mcp",
-        "points": 15,
-        "comments": 1,
-        "created_at": "2026-12-09T14:05:34.000Z"
+        "title": "What 490k people told Anthropic they want from AI",
+        "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+        "points": 86,
+        "comments": 132,
+        "created_at": "2026-12-10T17:04:23.000Z"
+      },
+      {
+        "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+        "url": "https://news.ycombinator.com/item?id=50840628",
+        "points": 42,
+        "comments": 30,
+        "created_at": "2026-12-10T16:47:56.000Z"
       }
     ],
     "vibeCoding": [
       {
         "title": "They are vibecoding in the field",
         "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-        "points": 690,
-        "comments": 378,
+        "points": 695,
+        "comments": 382,
         "created_at": "2026-12-07T17:00:54.000Z"
       },
       {
@@ -127,50 +127,43 @@
         "points": 17,
         "comments": 2,
         "created_at": "2026-11-27T23:08:57.000Z"
-      },
-      {
-        "title": "Treasury CIO Is Vibe Coding a Civilization Clone During Treasury Department Hack",
-        "url": "https://www.404media.co/sam-corcos-legatum-treasury-cio-is-vibe-coding-a-civilization-clone-during-treasury-department-hack/",
-        "points": 19,
-        "comments": 2,
-        "created_at": "2026-11-25T23:47:19.000Z"
       }
     ],
     "progDb": [
       {
+        "title": "Programming Vehicles in Games",
+        "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
+        "points": 155,
+        "comments": 43,
+        "created_at": "2026-12-10T12:48:51.000Z"
+      },
+      {
         "title": "Making Sense of RP2350 DMA Data Requests",
         "url": "https://www.linusakesson.net/programming/rp2350/dreq.php",
-        "points": 13,
+        "points": 14,
         "comments": 0,
         "created_at": "2026-12-09T04:29:14.000Z"
       },
       {
         "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
         "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-        "points": 1049,
-        "comments": 664,
+        "points": 1101,
+        "comments": 677,
         "created_at": "2026-12-08T14:48:53.000Z"
       },
       {
         "title": "Show HN: WhatUpSF – A web radio app that plays artists performing in SF tonight",
         "url": "https://www.whatupsf.com/",
-        "points": 15,
+        "points": 16,
         "comments": 1,
         "created_at": "2026-12-07T00:32:19.000Z"
       },
       {
         "title": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
         "url": "https://superdurable.io/",
-        "points": 15,
+        "points": 16,
         "comments": 12,
         "created_at": "2026-12-04T21:39:40.000Z"
-      },
-      {
-        "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
-        "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-        "points": 272,
-        "comments": 91,
-        "created_at": "2026-12-04T01:36:36.000Z"
       }
     ]
   }
