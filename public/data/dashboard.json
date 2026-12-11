@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-10T21:58:44.719Z",
+  "updatedAt": "2026-12-11T22:54:46.528Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 5.9,
-      "humidity": 90,
-      "wind_kph": 5.7,
-      "weather_code": 2,
-      "weather_desc": "Partly cloudy"
+      "temp_c": 5.5,
+      "humidity": 70,
+      "wind_kph": 6.6,
+      "weather_code": 0,
+      "weather_desc": "Clear sky"
     },
     "tomorrow": {
-      "date": "2026-12-12",
-      "temp_max_c": 14.7,
-      "temp_min_c": 4.8,
-      "humidity_max": 76,
-      "humidity_min": 43,
-      "wind_kph": 26,
+      "date": "2026-12-13",
+      "temp_max_c": 14.4,
+      "temp_min_c": 6.2,
+      "humidity_max": 87,
+      "humidity_min": 58,
+      "wind_kph": 14.2,
       "weather_code": 3,
       "weather_desc": "Overcast"
     }
   },
   "metals": {
-    "goldUSD": 3824.94,
+    "goldUSD": 3665,
     "oilUSD": 79,
-    "updatedAt": "2026-12-10T21:58:44.719Z",
-    "gold24KUSD": 122.97,
-    "gold21KUSD": 107.6,
-    "gold18KUSD": 92.23,
-    "gold24KJD": 87.19,
-    "gold21KJD": 76.29,
-    "gold18KJD": 65.39
+    "updatedAt": "2026-12-11T22:54:46.528Z",
+    "gold24KUSD": 117.83,
+    "gold21KUSD": 103.1,
+    "gold18KUSD": 88.37,
+    "gold24KJD": 83.54,
+    "gold21KJD": 73.1,
+    "gold18KJD": 62.66
   },
   "exchange": {
     "JOD": 0.709
   },
   "prayer": {
-    "fajr": "05:13",
-    "maghrib": "16:32",
-    "date": "10 Dec 2010"
+    "fajr": "05:14",
+    "maghrib": "16:33",
+    "date": "11 Dec 2011"
   },
   "events": [
     {
@@ -64,39 +64,39 @@
   "news": {
     "ai": [
       {
-        "title": "Behind the Curtain: Unsafe AI Houses",
-        "url": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices",
+        "title": "AI's 'Three Mile Island' Is Coming in 2027",
+        "url": "https://www.wsj.com/opinion/ais-three-mile-island-is-coming-in-2027-4e352d23",
         "points": 13,
-        "comments": 2,
-        "created_at": "2026-12-10T19:12:12.000Z"
+        "comments": 4,
+        "created_at": "2026-12-11T18:26:42.000Z"
       },
       {
-        "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
-        "url": "https://twitter.com/superalesha/status/2130956967006908910",
-        "points": 149,
-        "comments": 140,
-        "created_at": "2026-12-10T18:59:11.000Z"
+        "title": "The Warning Signs Flashing Red About America's Unprecedented Bet on AI",
+        "url": "https://www.wsj.com/tech/ai/the-warnings-signs-flashing-red-about-americas-unprecedented-bet-on-ai-63324a4b",
+        "points": 17,
+        "comments": 3,
+        "created_at": "2026-12-11T16:54:18.000Z"
       },
       {
-        "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
-        "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
-        "points": 108,
-        "comments": 72,
-        "created_at": "2026-12-10T18:03:56.000Z"
+        "title": "Google engineer resigns over 'reckless pace of AI development'",
+        "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+        "points": 15,
+        "comments": 6,
+        "created_at": "2026-12-11T16:48:30.000Z"
       },
       {
-        "title": "What 490k people told Anthropic they want from AI",
-        "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
-        "points": 86,
-        "comments": 132,
-        "created_at": "2026-12-10T17:04:23.000Z"
+        "title": "Ask HN: Technical Books for Learning AI?",
+        "url": "https://news.ycombinator.com/item?id=50854831",
+        "points": 76,
+        "comments": 70,
+        "created_at": "2026-12-11T15:57:15.000Z"
       },
       {
-        "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
-        "url": "https://news.ycombinator.com/item?id=50840628",
-        "points": 42,
-        "comments": 30,
-        "created_at": "2026-12-10T16:47:56.000Z"
+        "title": "Elizabeth Warren suggests jail time for AI executives who 'put people at risk'",
+        "url": "https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time",
+        "points": 12,
+        "comments": 3,
+        "created_at": "2026-12-11T13:07:54.000Z"
       }
     ],
     "vibeCoding": [
@@ -111,7 +111,7 @@
         "title": "Mistral Vibe: The coding agent for chonky codebases",
         "url": "https://mistral.ai/products/vibe/",
         "points": 489,
-        "comments": 170,
+        "comments": 171,
         "created_at": "2026-12-05T15:38:36.000Z"
       },
       {
@@ -133,22 +133,22 @@
       {
         "title": "Programming Vehicles in Games",
         "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
-        "points": 155,
-        "comments": 43,
+        "points": 206,
+        "comments": 55,
         "created_at": "2026-12-10T12:48:51.000Z"
       },
       {
         "title": "Making Sense of RP2350 DMA Data Requests",
         "url": "https://www.linusakesson.net/programming/rp2350/dreq.php",
-        "points": 14,
-        "comments": 0,
+        "points": 45,
+        "comments": 2,
         "created_at": "2026-12-09T04:29:14.000Z"
       },
       {
         "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
         "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-        "points": 1101,
-        "comments": 677,
+        "points": 1110,
+        "comments": 678,
         "created_at": "2026-12-08T14:48:53.000Z"
       },
       {
