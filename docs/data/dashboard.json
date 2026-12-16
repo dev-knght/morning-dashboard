@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-16T01:55:58.324Z",
+  "updatedAt": "2026-12-16T16:43:37.386Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 8.4,
-      "humidity": 83,
-      "wind_kph": 4.4,
+      "temp_c": 9.8,
+      "humidity": 84,
+      "wind_kph": 5.1,
       "weather_code": 3,
       "weather_desc": "Overcast"
     },
     "tomorrow": {
       "date": "2026-12-17",
-      "temp_max_c": 10.6,
-      "temp_min_c": 6.5,
-      "humidity_max": 94,
-      "humidity_min": 62,
-      "wind_kph": 24.8,
+      "temp_max_c": 10.2,
+      "temp_min_c": 6.8,
+      "humidity_max": 93,
+      "humidity_min": 73,
+      "wind_kph": 26.5,
       "weather_code": 80,
       "weather_desc": "Slight rain showers"
     }
@@ -23,7 +23,7 @@
   "metals": {
     "goldUSD": 3695.65,
     "oilUSD": 79,
-    "updatedAt": "2026-12-16T01:55:58.324Z",
+    "updatedAt": "2026-12-16T16:43:37.386Z",
     "gold24KUSD": 118.82,
     "gold21KUSD": 103.97,
     "gold18KUSD": 89.11,
@@ -64,39 +64,39 @@
   "news": {
     "ai": [
       {
-        "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
-        "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-        "points": 18,
-        "comments": 7,
-        "created_at": "2026-12-16T01:02:34.000Z"
+        "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+        "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+        "points": 109,
+        "comments": 25,
+        "created_at": "2026-12-16T15:54:59.000Z"
       },
       {
-        "title": "AI was cheap until we couldn't work without it",
-        "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-        "points": 66,
-        "comments": 118,
-        "created_at": "2026-12-15T21:57:34.000Z"
+        "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
+        "url": "https://thezvi.substack.com/p/dario-amodei-downplays-misalignment",
+        "points": 16,
+        "comments": 8,
+        "created_at": "2026-12-16T12:08:18.000Z"
       },
       {
-        "title": "Pope Leo urges world leaders not to use AI for war",
-        "url": "https://www.upi.com/Top_News/World-News/2026/12/15/pope-leo-world-peace-day-ai-message/5661797350369/",
-        "points": 11,
-        "comments": 3,
-        "created_at": "2026-12-15T18:55:12.000Z"
+        "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+        "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+        "points": 541,
+        "comments": 324,
+        "created_at": "2026-12-16T11:02:32.000Z"
       },
       {
-        "title": "Meta promoted AI with dead 13-year-old-boy's photo six days after apology",
-        "url": "https://www.dailymail.com/news/article-16370259/Meta-promoted-AI-dead-boys-photo.html",
-        "points": 21,
-        "comments": 9,
-        "created_at": "2026-12-15T16:32:14.000Z"
+        "title": "AI attack tools are making margin calls on tech debt",
+        "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+        "points": 399,
+        "comments": 245,
+        "created_at": "2026-12-16T03:26:39.000Z"
       },
       {
-        "title": "Ask HN: How do I stop getting dumber",
-        "url": "https://news.ycombinator.com/item?id=50906074",
-        "points": 572,
-        "comments": 422,
-        "created_at": "2026-12-15T15:26:14.000Z"
+        "title": "A Word on Generative AI",
+        "url": "https://lowendmac.com/2026/a-word-on-generative-ai/",
+        "points": 12,
+        "comments": 2,
+        "created_at": "2026-12-16T01:04:42.000Z"
       }
     ],
     "vibeCoding": [
@@ -131,18 +131,25 @@
     ],
     "progDb": [
       {
-        "title": "Show HN: Pomar – Small, fast compiling, system programming language",
-        "url": "https://bbodi.github.io/pomarlang/",
-        "points": 64,
-        "comments": 76,
-        "created_at": "2026-12-14T15:18:16.000Z"
+        "title": "OpenAI: Dynamic Weird Machine Programming",
+        "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+        "points": 40,
+        "comments": 20,
+        "created_at": "2026-12-16T13:05:07.000Z"
       },
       {
-        "title": "Reprogramming Kernels for Rubin",
-        "url": "https://modal.com/blog/reprogramming-rubin",
-        "points": 12,
-        "comments": 5,
-        "created_at": "2026-12-11T08:17:16.000Z"
+        "title": "Show HN: Ocelot – Compiled programming language for modelling programs with FSP",
+        "url": "https://github.com/ocelotlang/ocelot",
+        "points": 14,
+        "comments": 0,
+        "created_at": "2026-12-15T20:18:04.000Z"
+      },
+      {
+        "title": "Show HN: Pomar – Small, fast compiling, system programming language",
+        "url": "https://bbodi.github.io/pomarlang/",
+        "points": 65,
+        "comments": 77,
+        "created_at": "2026-12-14T15:18:16.000Z"
       },
       {
         "title": "Programming Vehicles in Games",
@@ -157,13 +164,6 @@
         "points": 47,
         "comments": 2,
         "created_at": "2026-12-09T04:29:14.000Z"
-      },
-      {
-        "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-        "points": 1120,
-        "comments": 685,
-        "created_at": "2026-12-08T14:48:53.000Z"
       }
     ]
   }
