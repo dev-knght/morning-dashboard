@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-15T00:38:08.616Z",
+  "updatedAt": "2026-12-16T01:55:58.324Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 6.4,
-      "humidity": 89,
-      "wind_kph": 6.1,
-      "weather_code": 2,
-      "weather_desc": "Partly cloudy"
+      "temp_c": 8.4,
+      "humidity": 83,
+      "wind_kph": 4.4,
+      "weather_code": 3,
+      "weather_desc": "Overcast"
     },
     "tomorrow": {
-      "date": "2026-12-16",
-      "temp_max_c": 12,
-      "temp_min_c": 6.2,
-      "humidity_max": 91,
-      "humidity_min": 64,
-      "wind_kph": 15.1,
+      "date": "2026-12-17",
+      "temp_max_c": 10.6,
+      "temp_min_c": 6.5,
+      "humidity_max": 94,
+      "humidity_min": 62,
+      "wind_kph": 24.8,
       "weather_code": 80,
       "weather_desc": "Slight rain showers"
     }
   },
   "metals": {
-    "goldUSD": 3663.94,
+    "goldUSD": 3695.65,
     "oilUSD": 79,
-    "updatedAt": "2026-12-15T00:38:08.616Z",
-    "gold24KUSD": 117.8,
-    "gold21KUSD": 103.07,
-    "gold18KUSD": 88.35,
-    "gold24KJD": 83.52,
-    "gold21KJD": 73.08,
-    "gold18KJD": 62.64
+    "updatedAt": "2026-12-16T01:55:58.324Z",
+    "gold24KUSD": 118.82,
+    "gold21KUSD": 103.97,
+    "gold18KUSD": 89.11,
+    "gold24KJD": 84.24,
+    "gold21KJD": 73.71,
+    "gold18KJD": 63.18
   },
   "exchange": {
     "JOD": 0.709
   },
   "prayer": {
-    "fajr": "05:16",
+    "fajr": "05:17",
     "maghrib": "16:34",
-    "date": "15 Dec 2015"
+    "date": "16 Dec 2016"
   },
   "events": [
     {
@@ -64,47 +64,47 @@
   "news": {
     "ai": [
       {
-        "title": "Google suspends work with AI data labeling startup Mercor",
-        "url": "https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/",
-        "points": 19,
-        "comments": 0,
-        "created_at": "2026-12-14T21:58:06.000Z"
+        "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+        "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+        "points": 18,
+        "comments": 7,
+        "created_at": "2026-12-16T01:02:34.000Z"
       },
       {
-        "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-        "url": "https://twitter.com/paulg/status/2132515722815316160",
-        "points": 46,
-        "comments": 68,
-        "created_at": "2026-12-14T18:25:33.000Z"
+        "title": "AI was cheap until we couldn't work without it",
+        "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+        "points": 66,
+        "comments": 118,
+        "created_at": "2026-12-15T21:57:34.000Z"
       },
       {
-        "title": "EFF Launches Tool to Help People Take Control of AI",
-        "url": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai",
-        "points": 17,
+        "title": "Pope Leo urges world leaders not to use AI for war",
+        "url": "https://www.upi.com/Top_News/World-News/2026/12/15/pope-leo-world-peace-day-ai-message/5661797350369/",
+        "points": 11,
         "comments": 3,
-        "created_at": "2026-12-14T17:54:29.000Z"
+        "created_at": "2026-12-15T18:55:12.000Z"
       },
       {
-        "title": "Anthropic boss says 'we don't know how' AI models work",
-        "url": "https://www.bbc.com/news/articles/cr0qjxl5dkwdo",
-        "points": 31,
-        "comments": 16,
-        "created_at": "2026-12-14T15:29:52.000Z"
+        "title": "Meta promoted AI with dead 13-year-old-boy's photo six days after apology",
+        "url": "https://www.dailymail.com/news/article-16370259/Meta-promoted-AI-dead-boys-photo.html",
+        "points": 21,
+        "comments": 9,
+        "created_at": "2026-12-15T16:32:14.000Z"
       },
       {
-        "title": "Ask HN: How do you deal with AI anxiety?",
-        "url": "https://news.ycombinator.com/item?id=50890747",
-        "points": 502,
-        "comments": 629,
-        "created_at": "2026-12-14T14:50:12.000Z"
+        "title": "Ask HN: How do I stop getting dumber",
+        "url": "https://news.ycombinator.com/item?id=50906074",
+        "points": 572,
+        "comments": 422,
+        "created_at": "2026-12-15T15:26:14.000Z"
       }
     ],
     "vibeCoding": [
       {
         "title": "Ask HN: What are your predictions for 2027?",
         "url": "https://news.ycombinator.com/item?id=50878976",
-        "points": 19,
-        "comments": 12,
+        "points": 21,
+        "comments": 13,
         "created_at": "2026-12-13T17:35:02.000Z"
       },
       {
@@ -124,7 +124,7 @@
       {
         "title": "The spectrum between coding and vibe coding",
         "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-        "points": 244,
+        "points": 245,
         "comments": 139,
         "created_at": "2026-12-04T16:33:53.000Z"
       }
@@ -133,14 +133,21 @@
       {
         "title": "Show HN: Pomar – Small, fast compiling, system programming language",
         "url": "https://bbodi.github.io/pomarlang/",
-        "points": 52,
-        "comments": 61,
+        "points": 64,
+        "comments": 76,
         "created_at": "2026-12-14T15:18:16.000Z"
+      },
+      {
+        "title": "Reprogramming Kernels for Rubin",
+        "url": "https://modal.com/blog/reprogramming-rubin",
+        "points": 12,
+        "comments": 5,
+        "created_at": "2026-12-11T08:17:16.000Z"
       },
       {
         "title": "Programming Vehicles in Games",
         "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
-        "points": 210,
+        "points": 211,
         "comments": 55,
         "created_at": "2026-12-10T12:48:51.000Z"
       },
@@ -154,16 +161,9 @@
       {
         "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
         "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-        "points": 1118,
-        "comments": 684,
+        "points": 1120,
+        "comments": 685,
         "created_at": "2026-12-08T14:48:53.000Z"
-      },
-      {
-        "title": "Show HN: WhatUpSF – A web radio app that plays artists performing in SF tonight",
-        "url": "https://www.whatupsf.com/",
-        "points": 16,
-        "comments": 1,
-        "created_at": "2026-12-07T00:32:19.000Z"
       }
     ]
   }
