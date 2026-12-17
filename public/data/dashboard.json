@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-16T23:46:04.235Z",
+  "updatedAt": "2026-12-17T12:25:37.886Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 8,
-      "humidity": 84,
-      "wind_kph": 4.3,
-      "weather_code": 2,
-      "weather_desc": "Partly cloudy"
+      "temp_c": 9.4,
+      "humidity": 89,
+      "wind_kph": 21.7,
+      "weather_code": 80,
+      "weather_desc": "Slight rain showers"
     },
     "tomorrow": {
       "date": "2026-12-18",
-      "temp_max_c": 12.4,
+      "temp_max_c": 12,
       "temp_min_c": 6.4,
       "humidity_max": 79,
-      "humidity_min": 56,
-      "wind_kph": 22,
+      "humidity_min": 63,
+      "wind_kph": 22.1,
       "weather_code": 2,
       "weather_desc": "Partly cloudy"
     }
   },
   "metals": {
-    "goldUSD": 3695.65,
+    "goldUSD": 3660.65,
     "oilUSD": 79,
-    "updatedAt": "2026-12-16T23:46:04.235Z",
-    "gold24KUSD": 118.82,
-    "gold21KUSD": 103.97,
-    "gold18KUSD": 89.11,
-    "gold24KJD": 84.24,
-    "gold21KJD": 73.71,
-    "gold18KJD": 63.18
+    "updatedAt": "2026-12-17T12:25:37.886Z",
+    "gold24KUSD": 117.69,
+    "gold21KUSD": 102.98,
+    "gold18KUSD": 88.27,
+    "gold24KJD": 83.44,
+    "gold21KJD": 73.01,
+    "gold18KJD": 62.58
   },
   "exchange": {
     "JOD": 0.709
   },
   "prayer": {
-    "fajr": "05:17",
-    "maghrib": "16:34",
-    "date": "16 Dec 2016"
+    "fajr": "05:18",
+    "maghrib": "16:35",
+    "date": "17 Dec 2017"
   },
   "events": [
     {
@@ -64,39 +64,39 @@
   "news": {
     "ai": [
       {
+        "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
+        "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+        "points": 39,
+        "comments": 15,
+        "created_at": "2026-12-17T02:59:38.000Z"
+      },
+      {
+        "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+        "url": "https://news.ycombinator.com/item?id=50927980",
+        "points": 1783,
+        "comments": 688,
+        "created_at": "2026-12-16T23:44:46.000Z"
+      },
+      {
         "title": "Show HN: I'm 80 and built a wisdom playground with AI",
         "url": "https://wisdomtable.ai/",
-        "points": 19,
-        "comments": 3,
+        "points": 342,
+        "comments": 88,
         "created_at": "2026-12-16T23:02:25.000Z"
+      },
+      {
+        "title": "NostrFace – Uncensorable open-weight AI models and datasets on Nostr",
+        "url": "https://nostrface.co/",
+        "points": 11,
+        "comments": 0,
+        "created_at": "2026-12-16T22:14:00.000Z"
       },
       {
         "title": "You have to be disagreeable to use AI well",
         "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
-        "points": 33,
-        "comments": 5,
+        "points": 49,
+        "comments": 13,
         "created_at": "2026-12-16T20:28:57.000Z"
-      },
-      {
-        "title": "World leaders warn of AI-driven catastrophe within months, possibly weeks",
-        "url": "https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/",
-        "points": 16,
-        "comments": 3,
-        "created_at": "2026-12-16T17:52:52.000Z"
-      },
-      {
-        "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
-        "url": "https://news.ycombinator.com/item?id=50922488",
-        "points": 132,
-        "comments": 210,
-        "created_at": "2026-12-16T17:10:35.000Z"
-      },
-      {
-        "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-        "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-        "points": 189,
-        "comments": 180,
-        "created_at": "2026-12-16T16:24:50.000Z"
       }
     ],
     "vibeCoding": [
@@ -133,28 +133,28 @@
       {
         "title": "Some final thoughts for the students in my grad programming languages class",
         "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
-        "points": 80,
-        "comments": 39,
+        "points": 102,
+        "comments": 56,
         "created_at": "2026-12-16T16:05:36.000Z"
       },
       {
         "title": "Dynamic Weird Machine Programming",
         "url": "https://openai.com/index/dynamic-weird-machine-programming/",
-        "points": 99,
-        "comments": 55,
+        "points": 105,
+        "comments": 57,
         "created_at": "2026-12-16T13:05:07.000Z"
       },
       {
         "title": "Show HN: Ocelot – Compiled programming language for modelling programs with FSP",
         "url": "https://github.com/ocelotlang/ocelot",
-        "points": 14,
+        "points": 15,
         "comments": 0,
         "created_at": "2026-12-15T20:18:04.000Z"
       },
       {
         "title": "Show HN: Pomar – Small, fast compiling, system programming language",
         "url": "https://bbodi.github.io/pomarlang/",
-        "points": 65,
+        "points": 67,
         "comments": 78,
         "created_at": "2026-12-14T15:18:16.000Z"
       },
