@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-18T12:00:58.703Z",
+  "updatedAt": "2026-12-18T21:37:28.619Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 6.9,
-      "humidity": 78,
-      "wind_kph": 14.8,
+      "temp_c": 6.5,
+      "humidity": 76,
+      "wind_kph": 4,
       "weather_code": 0,
       "weather_desc": "Clear sky"
     },
     "tomorrow": {
-      "date": "2026-12-19",
-      "temp_max_c": 13.5,
-      "temp_min_c": 3.4,
-      "humidity_max": 88,
-      "humidity_min": 39,
-      "wind_kph": 15.3,
+      "date": "2026-12-20",
+      "temp_max_c": 12.9,
+      "temp_min_c": 5.3,
+      "humidity_max": 55,
+      "humidity_min": 37,
+      "wind_kph": 28.4,
       "weather_code": 3,
       "weather_desc": "Overcast"
     }
@@ -23,7 +23,7 @@
   "metals": {
     "goldUSD": 3690.54,
     "oilUSD": 79,
-    "updatedAt": "2026-12-18T12:00:58.703Z",
+    "updatedAt": "2026-12-18T21:37:28.619Z",
     "gold24KUSD": 118.65,
     "gold21KUSD": 103.82,
     "gold18KUSD": 88.99,
@@ -64,39 +64,39 @@
   "news": {
     "ai": [
       {
-        "title": "Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep",
-        "url": "https://valuationvertigo.com",
+        "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+        "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+        "points": 116,
+        "comments": 131,
+        "created_at": "2026-12-18T20:30:37.000Z"
+      },
+      {
+        "title": "Leading Google AI researcher resigns, warning of 'AI Chernobyl'",
+        "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
         "points": 12,
-        "comments": 3,
-        "created_at": "2026-12-18T10:33:35.000Z"
+        "comments": 1,
+        "created_at": "2026-12-18T19:51:41.000Z"
       },
       {
-        "title": "Lies, Damned Lies, and AI Benchmarks",
-        "url": "https://hamel.dev/blog/posts/benchmarks/",
-        "points": 104,
-        "comments": 37,
-        "created_at": "2026-12-18T08:44:07.000Z"
+        "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+        "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+        "points": 82,
+        "comments": 44,
+        "created_at": "2026-12-18T18:16:57.000Z"
       },
       {
-        "title": "Eric Raymond on Using AI in Open Source Projects",
-        "url": "https://twitter.com/esrtweet/status/2133715280073244967",
-        "points": 14,
-        "comments": 6,
-        "created_at": "2026-12-18T05:19:07.000Z"
+        "title": "Paying Podcasters to Improve Open-Weight AI for Conversational Hindi",
+        "url": "https://zencastr.com/blog/paying-podcasters-to-improve-conversational-hindi",
+        "points": 20,
+        "comments": 0,
+        "created_at": "2026-12-18T18:10:15.000Z"
       },
       {
-        "title": "AI companies said the quiet part out loud",
-        "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-        "points": 136,
-        "comments": 193,
-        "created_at": "2026-12-17T21:33:07.000Z"
-      },
-      {
-        "title": "If AI takes all the jobs, what will people do all day?",
-        "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-        "points": 147,
-        "comments": 385,
-        "created_at": "2026-12-17T13:40:46.000Z"
+        "title": "Ask HN: What is the point of LICENCE in the AI age?",
+        "url": "https://news.ycombinator.com/item?id=50954030",
+        "points": 97,
+        "comments": 139,
+        "created_at": "2026-12-18T16:59:32.000Z"
       }
     ],
     "vibeCoding": [
@@ -120,21 +120,14 @@
         "points": 490,
         "comments": 170,
         "created_at": "2026-12-05T15:38:36.000Z"
-      },
-      {
-        "title": "The spectrum between coding and vibe coding",
-        "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-        "points": 245,
-        "comments": 139,
-        "created_at": "2026-12-04T16:33:53.000Z"
       }
     ],
     "progDb": [
       {
         "title": "Ask HN: What should one do to take back the control of his life?",
         "url": "https://news.ycombinator.com/item?id=50934887",
-        "points": 13,
-        "comments": 22,
+        "points": 14,
+        "comments": 23,
         "created_at": "2026-12-17T12:40:55.000Z"
       },
       {
@@ -147,14 +140,14 @@
       {
         "title": "Some final thoughts for the students in my grad programming languages class",
         "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
-        "points": 109,
+        "points": 110,
         "comments": 67,
         "created_at": "2026-12-16T16:05:36.000Z"
       },
       {
         "title": "Dynamic Weird Machine Programming",
         "url": "https://openai.com/index/dynamic-weird-machine-programming/",
-        "points": 109,
+        "points": 112,
         "comments": 60,
         "created_at": "2026-12-16T13:05:07.000Z"
       },
