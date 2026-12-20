@@ -1,33 +1,33 @@
 {
-  "updatedAt": "2026-12-19T20:54:02.364Z",
+  "updatedAt": "2026-12-20T11:40:34.300Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 7,
-      "humidity": 50,
-      "wind_kph": 18.2,
-      "weather_code": 3,
-      "weather_desc": "Overcast"
+      "temp_c": 13.8,
+      "humidity": 37,
+      "wind_kph": 25.3,
+      "weather_code": 0,
+      "weather_desc": "Clear sky"
     },
     "tomorrow": {
-      "date": "2026-12-20",
-      "temp_max_c": 13.6,
-      "temp_min_c": 5.5,
-      "humidity_max": 61,
-      "humidity_min": 37,
-      "wind_kph": 29.2,
+      "date": "2026-12-21",
+      "temp_max_c": 14.3,
+      "temp_min_c": 5.9,
+      "humidity_max": 63,
+      "humidity_min": 35,
+      "wind_kph": 29.6,
       "weather_code": 3,
       "weather_desc": "Overcast"
     }
   },
   "metals": {
-    "goldUSD": 3657.67,
+    "goldUSD": 3657.62,
     "oilUSD": 79,
-    "updatedAt": "2026-12-19T20:54:02.364Z",
+    "updatedAt": "2026-12-20T11:40:34.300Z",
     "gold24KUSD": 117.6,
     "gold21KUSD": 102.9,
     "gold18KUSD": 88.2,
-    "gold24KJD": 83.38,
+    "gold24KJD": 83.37,
     "gold21KJD": 72.95,
     "gold18KJD": 62.53
   },
@@ -35,9 +35,9 @@
     "JOD": 0.709
   },
   "prayer": {
-    "fajr": "05:19",
-    "maghrib": "16:35",
-    "date": "19 Dec 2019"
+    "fajr": "05:20",
+    "maghrib": "16:36",
+    "date": "20 Dec 2020"
   },
   "events": [
     {
@@ -64,39 +64,39 @@
   "news": {
     "ai": [
       {
-        "title": "US retail investors' exposure to AI stocks grows to more than a third",
-        "url": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b",
-        "points": 14,
-        "comments": 2,
-        "created_at": "2026-12-19T18:37:48.000Z"
+        "title": "Improve HN: Hide all AI-related posts (including this one)",
+        "url": "https://news.ycombinator.com/item?id=50970720",
+        "points": 20,
+        "comments": 15,
+        "created_at": "2026-12-19T22:07:12.000Z"
       },
       {
-        "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-        "url": "https://news.ycombinator.com/item?id=50968353",
-        "points": 472,
-        "comments": 191,
-        "created_at": "2026-12-19T18:29:30.000Z"
+        "title": "Don't let Anthropic's fear drive us into a government-enforced AI oligopoly",
+        "url": "https://jacob.gold/posts/dont-let-fear-drive-us-into-a-government-enforced-ai-oligopoly/",
+        "points": 22,
+        "comments": 1,
+        "created_at": "2026-12-19T21:58:28.000Z"
       },
       {
-        "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-        "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-        "points": 39,
-        "comments": 3,
-        "created_at": "2026-12-19T17:41:33.000Z"
+        "title": "Cancel Claude and Keep AI Research Open",
+        "url": "https://dumpclaude.com/",
+        "points": 263,
+        "comments": 63,
+        "created_at": "2026-12-19T21:29:21.000Z"
       },
       {
-        "title": "Leading Google AI researcher resigns, warning of 'AI Chernobyl'",
-        "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-        "points": 15,
-        "comments": 4,
-        "created_at": "2026-12-19T17:39:48.000Z"
+        "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+        "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+        "points": 67,
+        "comments": 24,
+        "created_at": "2026-12-19T20:04:52.000Z"
       },
       {
-        "title": "HSBC blocks customers from linking AI tools to accounts",
-        "url": "https://www.thetimes.com/business/technology/article/hsbc-blocks-customers-from-linking-ai-tools-to-accounts-shvp989cf",
-        "points": 12,
-        "comments": 3,
-        "created_at": "2026-12-19T17:39:15.000Z"
+        "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+        "url": "https://news.ycombinator.com/item?id=50968901",
+        "points": 715,
+        "comments": 124,
+        "created_at": "2026-12-19T19:18:21.000Z"
       }
     ],
     "vibeCoding": [
