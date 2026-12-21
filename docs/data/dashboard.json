@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-20T21:07:25.665Z",
+  "updatedAt": "2026-12-21T14:18:51.359Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 7.9,
-      "humidity": 47,
-      "wind_kph": 14.7,
+      "temp_c": 13.8,
+      "humidity": 32,
+      "wind_kph": 19.7,
       "weather_code": 0,
       "weather_desc": "Clear sky"
     },
     "tomorrow": {
       "date": "2026-12-22",
-      "temp_max_c": 16.2,
-      "temp_min_c": 6.9,
-      "humidity_max": 55,
-      "humidity_min": 34,
-      "wind_kph": 33.2,
+      "temp_max_c": 16.3,
+      "temp_min_c": 6.8,
+      "humidity_max": 53,
+      "humidity_min": 32,
+      "wind_kph": 33.3,
       "weather_code": 2,
       "weather_desc": "Partly cloudy"
     }
   },
   "metals": {
-    "goldUSD": 3657.62,
+    "goldUSD": 3673.7,
     "oilUSD": 79,
-    "updatedAt": "2026-12-20T21:07:25.665Z",
-    "gold24KUSD": 117.6,
-    "gold21KUSD": 102.9,
-    "gold18KUSD": 88.2,
-    "gold24KJD": 83.37,
-    "gold21KJD": 72.95,
-    "gold18KJD": 62.53
+    "updatedAt": "2026-12-21T14:18:51.359Z",
+    "gold24KUSD": 118.11,
+    "gold21KUSD": 103.35,
+    "gold18KUSD": 88.58,
+    "gold24KJD": 83.74,
+    "gold21KJD": 73.27,
+    "gold18KJD": 62.81
   },
   "exchange": {
     "JOD": 0.709
@@ -37,7 +37,7 @@
   "prayer": {
     "fajr": "05:20",
     "maghrib": "16:36",
-    "date": "20 Dec 2020"
+    "date": "21 Dec 2021"
   },
   "events": [
     {
@@ -64,39 +64,39 @@
   "news": {
     "ai": [
       {
-        "title": "Ask HN: Future of AI?",
-        "url": "https://news.ycombinator.com/item?id=50977135",
-        "points": 125,
-        "comments": 248,
-        "created_at": "2026-12-20T14:12:38.000Z"
+        "title": "Epic Games Prohibits AI Models to Train on Their Content",
+        "url": "https://legal.epicgames.com/epicgames/tos/preview",
+        "points": 58,
+        "comments": 59,
+        "created_at": "2026-12-21T09:38:13.000Z"
       },
       {
-        "title": "Can Archives Remain Open in the Age of AI?",
-        "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
-        "points": 64,
-        "comments": 23,
-        "created_at": "2026-12-20T07:51:46.000Z"
+        "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+        "url": "https://www.reuters.com/world/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-new-congress-2026-12-18/",
+        "points": 21,
+        "comments": 6,
+        "created_at": "2026-12-21T03:37:25.000Z"
       },
       {
-        "title": "Improve HN: Hide all AI-related posts (including this one)",
-        "url": "https://news.ycombinator.com/item?id=50970720",
-        "points": 23,
-        "comments": 15,
-        "created_at": "2026-12-19T22:07:12.000Z"
+        "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+        "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+        "points": 302,
+        "comments": 186,
+        "created_at": "2026-12-21T01:58:31.000Z"
       },
       {
-        "title": "Don't let Anthropic's fear drive us into a government-enforced AI oligopoly",
-        "url": "https://jacob.gold/posts/dont-let-fear-drive-us-into-a-government-enforced-ai-oligopoly/",
-        "points": 27,
-        "comments": 1,
-        "created_at": "2026-12-19T21:58:28.000Z"
+        "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
+        "points": 17,
+        "comments": 5,
+        "created_at": "2026-12-21T01:55:11.000Z"
       },
       {
-        "title": "Cancel Claude and Keep AI Research Open",
-        "url": "https://dumpclaude.com/",
-        "points": 275,
-        "comments": 63,
-        "created_at": "2026-12-19T21:29:21.000Z"
+        "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+        "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+        "points": 184,
+        "comments": 120,
+        "created_at": "2026-12-21T01:45:19.000Z"
       }
     ],
     "vibeCoding": [
@@ -117,6 +117,20 @@
     ],
     "progDb": [
       {
+        "title": "Iskierka – programming language for synthetic data generation",
+        "url": "https://github.com/wojfil/iskierka",
+        "points": 99,
+        "comments": 8,
+        "created_at": "2026-12-20T20:53:11.000Z"
+      },
+      {
+        "title": "Pattern Matching for C++29",
+        "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/",
+        "points": 56,
+        "comments": 34,
+        "created_at": "2026-12-18T08:48:03.000Z"
+      },
+      {
         "title": "Long Live Lean and Assembly!",
         "url": "https://kim-em.github.io/blog/2026-12-15-programming-languages-are-dead-long-live-lean--assembly/",
         "points": 11,
@@ -136,20 +150,6 @@
         "points": 12,
         "comments": 1,
         "created_at": "2026-12-16T19:39:51.000Z"
-      },
-      {
-        "title": "Some final thoughts for the students in my grad programming languages class",
-        "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
-        "points": 111,
-        "comments": 69,
-        "created_at": "2026-12-16T16:05:36.000Z"
-      },
-      {
-        "title": "Dynamic Weird Machine Programming",
-        "url": "https://openai.com/index/dynamic-weird-machine-programming/",
-        "points": 112,
-        "comments": 60,
-        "created_at": "2026-12-16T13:05:07.000Z"
       }
     ]
   }
