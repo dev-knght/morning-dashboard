@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-22T13:31:47.386Z",
+  "updatedAt": "2026-12-22T22:45:31.126Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 16.7,
-      "humidity": 30,
-      "wind_kph": 17.8,
-      "weather_code": 1,
-      "weather_desc": "Mainly clear"
+      "temp_c": 11.1,
+      "humidity": 45,
+      "wind_kph": 18.4,
+      "weather_code": 0,
+      "weather_desc": "Clear sky"
     },
     "tomorrow": {
-      "date": "2026-12-23",
-      "temp_max_c": 19.3,
-      "temp_min_c": 9.5,
-      "humidity_max": 53,
-      "humidity_min": 30,
-      "wind_kph": 27.6,
+      "date": "2026-12-24",
+      "temp_max_c": 20.6,
+      "temp_min_c": 12.1,
+      "humidity_max": 49,
+      "humidity_min": 27,
+      "wind_kph": 34.9,
       "weather_code": 3,
       "weather_desc": "Overcast"
     }
@@ -23,7 +23,7 @@
   "metals": {
     "goldUSD": 3624.56,
     "oilUSD": 79,
-    "updatedAt": "2026-12-22T13:31:47.386Z",
+    "updatedAt": "2026-12-22T22:45:31.126Z",
     "gold24KUSD": 116.53,
     "gold21KUSD": 101.97,
     "gold18KUSD": 87.4,
@@ -64,54 +64,61 @@
   "news": {
     "ai": [
       {
-        "title": "Does Software Architecture Still Matter When AI Writes All the Code",
-        "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
-        "points": 23,
-        "comments": 26,
-        "created_at": "2026-12-22T10:00:52.000Z"
-      },
-      {
-        "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-        "url": "https://news.ycombinator.com/item?id=51004044",
-        "points": 565,
-        "comments": 231,
-        "created_at": "2026-12-22T09:36:14.000Z"
-      },
-      {
-        "title": "Real AI Pushback Might Begin",
-        "url": "https://www.theatlantic.com/culture/2026/12/2026-the-year-of-ai-inevitablism/689884/",
-        "points": 16,
-        "comments": 1,
-        "created_at": "2026-12-22T04:30:31.000Z"
-      },
-      {
-        "title": "All 11 xAI co-founders have now reportedly left Elon Musk's AI company",
-        "url": "https://thenextweb.com/news/xai-all-cofounders-departed-musk-spacex-rebuild",
-        "points": 12,
+        "title": "Making AI represent knowledge more accurately using less space",
+        "url": "https://arxiv.org/abs/2612.32595",
+        "points": 33,
         "comments": 2,
-        "created_at": "2026-12-21T23:03:55.000Z"
+        "created_at": "2026-12-22T21:20:14.000Z"
       },
       {
-        "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-        "url": "https://iacr.org/policy/ai_statement.html",
-        "points": 101,
-        "comments": 21,
-        "created_at": "2026-12-21T22:56:11.000Z"
+        "title": "AI is worse for the climate than previously known",
+        "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+        "points": 155,
+        "comments": 66,
+        "created_at": "2026-12-22T21:02:33.000Z"
+      },
+      {
+        "title": "Israel has not lifted Gaza aid blockade, says as fifth child dies of hypothermia",
+        "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+        "points": 23,
+        "comments": 0,
+        "created_at": "2026-12-22T20:56:14.000Z"
+      },
+      {
+        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis",
+        "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+        "points": 13,
+        "comments": 7,
+        "created_at": "2026-12-22T20:06:29.000Z"
+      },
+      {
+        "title": "I do not consent to be governed by AI corporations",
+        "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+        "points": 150,
+        "comments": 26,
+        "created_at": "2026-12-22T19:28:08.000Z"
       }
     ],
     "vibeCoding": [
       {
+        "title": "Ask HN: Who is still coding and why?",
+        "url": "https://news.ycombinator.com/item?id=51005488",
+        "points": 32,
+        "comments": 56,
+        "created_at": "2026-12-22T12:07:06.000Z"
+      },
+      {
         "title": "Indie dev quits game development after $11 ChatGPT clone copies work",
         "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community",
-        "points": 27,
+        "points": 28,
         "comments": 14,
         "created_at": "2026-12-21T20:12:59.000Z"
       },
       {
         "title": "Ask HN: So, where is all the improvement?",
         "url": "https://news.ycombinator.com/item?id=50993690",
-        "points": 312,
-        "comments": 395,
+        "points": 325,
+        "comments": 417,
         "created_at": "2026-12-21T17:27:26.000Z"
       },
       {
@@ -124,16 +131,23 @@
     ],
     "progDb": [
       {
+        "title": "Blood – Programming Language",
+        "url": "https://github.com/anomalyco/blood",
+        "points": 205,
+        "comments": 88,
+        "created_at": "2026-12-22T20:37:35.000Z"
+      },
+      {
         "title": "Iskierka – programming language for synthetic data generation",
         "url": "https://github.com/wojfil/iskierka",
-        "points": 110,
+        "points": 111,
         "comments": 11,
         "created_at": "2026-12-20T20:53:11.000Z"
       },
       {
         "title": "Pattern Matching for C++29",
         "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/",
-        "points": 64,
+        "points": 65,
         "comments": 39,
         "created_at": "2026-12-18T08:48:03.000Z"
       },
@@ -150,13 +164,6 @@
         "points": 15,
         "comments": 23,
         "created_at": "2026-12-17T12:40:55.000Z"
-      },
-      {
-        "title": "Tool Calling for Weight Space Programming",
-        "url": "https://weightspacetools.dev/",
-        "points": 12,
-        "comments": 1,
-        "created_at": "2026-12-16T19:39:51.000Z"
       }
     ]
   }
