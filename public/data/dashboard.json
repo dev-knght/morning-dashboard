@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-22T00:04:46.889Z",
+  "updatedAt": "2026-12-22T13:31:47.386Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 8.2,
-      "humidity": 46,
-      "wind_kph": 16.6,
-      "weather_code": 0,
-      "weather_desc": "Clear sky"
+      "temp_c": 16.7,
+      "humidity": 30,
+      "wind_kph": 17.8,
+      "weather_code": 1,
+      "weather_desc": "Mainly clear"
     },
     "tomorrow": {
       "date": "2026-12-23",
-      "temp_max_c": 19,
-      "temp_min_c": 9.6,
+      "temp_max_c": 19.3,
+      "temp_min_c": 9.5,
       "humidity_max": 53,
-      "humidity_min": 31,
-      "wind_kph": 30.6,
+      "humidity_min": 30,
+      "wind_kph": 27.6,
       "weather_code": 3,
       "weather_desc": "Overcast"
     }
@@ -23,7 +23,7 @@
   "metals": {
     "goldUSD": 3624.56,
     "oilUSD": 79,
-    "updatedAt": "2026-12-22T00:04:46.889Z",
+    "updatedAt": "2026-12-22T13:31:47.386Z",
     "gold24KUSD": 116.53,
     "gold21KUSD": 101.97,
     "gold18KUSD": 87.4,
@@ -64,54 +64,54 @@
   "news": {
     "ai": [
       {
+        "title": "Does Software Architecture Still Matter When AI Writes All the Code",
+        "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
+        "points": 23,
+        "comments": 26,
+        "created_at": "2026-12-22T10:00:52.000Z"
+      },
+      {
+        "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+        "url": "https://news.ycombinator.com/item?id=51004044",
+        "points": 565,
+        "comments": 231,
+        "created_at": "2026-12-22T09:36:14.000Z"
+      },
+      {
+        "title": "Real AI Pushback Might Begin",
+        "url": "https://www.theatlantic.com/culture/2026/12/2026-the-year-of-ai-inevitablism/689884/",
+        "points": 16,
+        "comments": 1,
+        "created_at": "2026-12-22T04:30:31.000Z"
+      },
+      {
+        "title": "All 11 xAI co-founders have now reportedly left Elon Musk's AI company",
+        "url": "https://thenextweb.com/news/xai-all-cofounders-departed-musk-spacex-rebuild",
+        "points": 12,
+        "comments": 2,
+        "created_at": "2026-12-21T23:03:55.000Z"
+      },
+      {
         "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
         "url": "https://iacr.org/policy/ai_statement.html",
-        "points": 16,
-        "comments": 5,
+        "points": 101,
+        "comments": 21,
         "created_at": "2026-12-21T22:56:11.000Z"
-      },
-      {
-        "title": "If I could enlist in a war against AI, I would, in a heartbeat",
-        "url": "https://ivanca.github.io/ai/2026/12/21/if-i-could-enlist-in-a-war-against-ai/",
-        "points": 15,
-        "comments": 11,
-        "created_at": "2026-12-21T21:42:29.000Z"
-      },
-      {
-        "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
-        "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
-        "points": 42,
-        "comments": 1,
-        "created_at": "2026-12-21T20:35:49.000Z"
-      },
-      {
-        "title": "Ask HN: So, where is all the improvement?",
-        "url": "https://news.ycombinator.com/item?id=50993690",
-        "points": 282,
-        "comments": 357,
-        "created_at": "2026-12-21T17:27:26.000Z"
-      },
-      {
-        "title": "Japan favoured by AI models when tested on open-ended cultural questions",
-        "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
-        "points": 67,
-        "comments": 99,
-        "created_at": "2026-12-21T16:49:21.000Z"
       }
     ],
     "vibeCoding": [
       {
         "title": "Indie dev quits game development after $11 ChatGPT clone copies work",
         "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community",
-        "points": 17,
-        "comments": 7,
+        "points": 27,
+        "comments": 14,
         "created_at": "2026-12-21T20:12:59.000Z"
       },
       {
         "title": "Ask HN: So, where is all the improvement?",
         "url": "https://news.ycombinator.com/item?id=50993690",
-        "points": 282,
-        "comments": 357,
+        "points": 312,
+        "comments": 395,
         "created_at": "2026-12-21T17:27:26.000Z"
       },
       {
@@ -126,15 +126,15 @@
       {
         "title": "Iskierka – programming language for synthetic data generation",
         "url": "https://github.com/wojfil/iskierka",
-        "points": 109,
+        "points": 110,
         "comments": 11,
         "created_at": "2026-12-20T20:53:11.000Z"
       },
       {
         "title": "Pattern Matching for C++29",
         "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/",
-        "points": 63,
-        "comments": 38,
+        "points": 64,
+        "comments": 39,
         "created_at": "2026-12-18T08:48:03.000Z"
       },
       {
