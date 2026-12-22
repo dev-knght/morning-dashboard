@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-21T14:18:51.359Z",
+  "updatedAt": "2026-12-22T00:04:46.889Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 13.8,
-      "humidity": 32,
-      "wind_kph": 19.7,
+      "temp_c": 8.2,
+      "humidity": 46,
+      "wind_kph": 16.6,
       "weather_code": 0,
       "weather_desc": "Clear sky"
     },
     "tomorrow": {
-      "date": "2026-12-22",
-      "temp_max_c": 16.3,
-      "temp_min_c": 6.8,
+      "date": "2026-12-23",
+      "temp_max_c": 19,
+      "temp_min_c": 9.6,
       "humidity_max": 53,
-      "humidity_min": 32,
-      "wind_kph": 33.3,
-      "weather_code": 2,
-      "weather_desc": "Partly cloudy"
+      "humidity_min": 31,
+      "wind_kph": 30.6,
+      "weather_code": 3,
+      "weather_desc": "Overcast"
     }
   },
   "metals": {
-    "goldUSD": 3673.7,
+    "goldUSD": 3624.56,
     "oilUSD": 79,
-    "updatedAt": "2026-12-21T14:18:51.359Z",
-    "gold24KUSD": 118.11,
-    "gold21KUSD": 103.35,
-    "gold18KUSD": 88.58,
-    "gold24KJD": 83.74,
-    "gold21KJD": 73.27,
-    "gold18KJD": 62.81
+    "updatedAt": "2026-12-22T00:04:46.889Z",
+    "gold24KUSD": 116.53,
+    "gold21KUSD": 101.97,
+    "gold18KUSD": 87.4,
+    "gold24KJD": 82.62,
+    "gold21KJD": 72.29,
+    "gold18KJD": 61.97
   },
   "exchange": {
     "JOD": 0.709
   },
   "prayer": {
-    "fajr": "05:20",
-    "maghrib": "16:36",
-    "date": "21 Dec 2021"
+    "fajr": "06:20",
+    "maghrib": "17:37",
+    "date": "22 Dec 2022"
   },
   "events": [
     {
@@ -64,70 +64,77 @@
   "news": {
     "ai": [
       {
-        "title": "Epic Games Prohibits AI Models to Train on Their Content",
-        "url": "https://legal.epicgames.com/epicgames/tos/preview",
-        "points": 58,
-        "comments": 59,
-        "created_at": "2026-12-21T09:38:13.000Z"
-      },
-      {
-        "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
-        "url": "https://www.reuters.com/world/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-new-congress-2026-12-18/",
-        "points": 21,
-        "comments": 6,
-        "created_at": "2026-12-21T03:37:25.000Z"
-      },
-      {
-        "title": "EY study finds AI value is lost where work hasn’t been redesigned",
-        "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-        "points": 302,
-        "comments": 186,
-        "created_at": "2026-12-21T01:58:31.000Z"
-      },
-      {
-        "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
-        "points": 17,
+        "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+        "url": "https://iacr.org/policy/ai_statement.html",
+        "points": 16,
         "comments": 5,
-        "created_at": "2026-12-21T01:55:11.000Z"
+        "created_at": "2026-12-21T22:56:11.000Z"
       },
       {
-        "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-        "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-        "points": 184,
-        "comments": 120,
-        "created_at": "2026-12-21T01:45:19.000Z"
+        "title": "If I could enlist in a war against AI, I would, in a heartbeat",
+        "url": "https://ivanca.github.io/ai/2026/12/21/if-i-could-enlist-in-a-war-against-ai/",
+        "points": 15,
+        "comments": 11,
+        "created_at": "2026-12-21T21:42:29.000Z"
+      },
+      {
+        "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+        "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
+        "points": 42,
+        "comments": 1,
+        "created_at": "2026-12-21T20:35:49.000Z"
+      },
+      {
+        "title": "Ask HN: So, where is all the improvement?",
+        "url": "https://news.ycombinator.com/item?id=50993690",
+        "points": 282,
+        "comments": 357,
+        "created_at": "2026-12-21T17:27:26.000Z"
+      },
+      {
+        "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+        "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+        "points": 67,
+        "comments": 99,
+        "created_at": "2026-12-21T16:49:21.000Z"
       }
     ],
     "vibeCoding": [
+      {
+        "title": "Indie dev quits game development after $11 ChatGPT clone copies work",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community",
+        "points": 17,
+        "comments": 7,
+        "created_at": "2026-12-21T20:12:59.000Z"
+      },
+      {
+        "title": "Ask HN: So, where is all the improvement?",
+        "url": "https://news.ycombinator.com/item?id=50993690",
+        "points": 282,
+        "comments": 357,
+        "created_at": "2026-12-21T17:27:26.000Z"
+      },
       {
         "title": "Ask HN: What are your predictions for 2027?",
         "url": "https://news.ycombinator.com/item?id=50878976",
         "points": 22,
         "comments": 13,
         "created_at": "2026-12-13T17:35:02.000Z"
-      },
-      {
-        "title": "They are vibecoding in the field",
-        "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-        "points": 696,
-        "comments": 381,
-        "created_at": "2026-12-07T17:00:54.000Z"
       }
     ],
     "progDb": [
       {
         "title": "Iskierka – programming language for synthetic data generation",
         "url": "https://github.com/wojfil/iskierka",
-        "points": 99,
-        "comments": 8,
+        "points": 109,
+        "comments": 11,
         "created_at": "2026-12-20T20:53:11.000Z"
       },
       {
         "title": "Pattern Matching for C++29",
         "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/",
-        "points": 56,
-        "comments": 34,
+        "points": 63,
+        "comments": 38,
         "created_at": "2026-12-18T08:48:03.000Z"
       },
       {
