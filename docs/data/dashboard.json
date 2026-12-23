@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-22T22:45:31.126Z",
+  "updatedAt": "2026-12-23T13:08:53.408Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 11.1,
-      "humidity": 45,
-      "wind_kph": 18.4,
-      "weather_code": 0,
-      "weather_desc": "Clear sky"
+      "temp_c": 19.7,
+      "humidity": 27,
+      "wind_kph": 19.3,
+      "weather_code": 3,
+      "weather_desc": "Overcast"
     },
     "tomorrow": {
       "date": "2026-12-24",
-      "temp_max_c": 20.6,
-      "temp_min_c": 12.1,
-      "humidity_max": 49,
-      "humidity_min": 27,
-      "wind_kph": 34.9,
+      "temp_max_c": 21.8,
+      "temp_min_c": 11.8,
+      "humidity_max": 44,
+      "humidity_min": 24,
+      "wind_kph": 34.8,
       "weather_code": 3,
       "weather_desc": "Overcast"
     }
   },
   "metals": {
-    "goldUSD": 3624.56,
+    "goldUSD": 3606.27,
     "oilUSD": 79,
-    "updatedAt": "2026-12-22T22:45:31.126Z",
-    "gold24KUSD": 116.53,
-    "gold21KUSD": 101.97,
-    "gold18KUSD": 87.4,
-    "gold24KJD": 82.62,
-    "gold21KJD": 72.29,
-    "gold18KJD": 61.97
+    "updatedAt": "2026-12-23T13:08:53.408Z",
+    "gold24KUSD": 115.94,
+    "gold21KUSD": 101.45,
+    "gold18KUSD": 86.96,
+    "gold24KJD": 82.2,
+    "gold21KJD": 71.93,
+    "gold18KJD": 61.65
   },
   "exchange": {
     "JOD": 0.709
   },
   "prayer": {
-    "fajr": "06:20",
+    "fajr": "06:21",
     "maghrib": "17:37",
-    "date": "22 Dec 2022"
+    "date": "23 Dec 2023"
   },
   "events": [
     {
@@ -64,47 +64,47 @@
   "news": {
     "ai": [
       {
-        "title": "Making AI represent knowledge more accurately using less space",
-        "url": "https://arxiv.org/abs/2612.32595",
-        "points": 33,
-        "comments": 2,
-        "created_at": "2026-12-22T21:20:14.000Z"
+        "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
+        "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+        "points": 25,
+        "comments": 21,
+        "created_at": "2026-12-23T11:41:05.000Z"
       },
       {
-        "title": "AI is worse for the climate than previously known",
-        "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-        "points": 155,
-        "comments": 66,
-        "created_at": "2026-12-22T21:02:33.000Z"
+        "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+        "url": "https://news.ycombinator.com/item?id=51020354",
+        "points": 194,
+        "comments": 111,
+        "created_at": "2026-12-23T08:57:45.000Z"
       },
       {
-        "title": "Israel has not lifted Gaza aid blockade, says as fifth child dies of hypothermia",
-        "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
-        "points": 23,
-        "comments": 0,
-        "created_at": "2026-12-22T20:56:14.000Z"
+        "title": "Update: Google took down the blog post on AI search and traffic declines",
+        "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+        "points": 30,
+        "comments": 4,
+        "created_at": "2026-12-23T06:40:41.000Z"
       },
       {
-        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis",
-        "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+        "title": "JP Morgan AI Tracker report [pdf]",
+        "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
+        "points": 39,
+        "comments": 10,
+        "created_at": "2026-12-23T05:03:17.000Z"
+      },
+      {
+        "title": "[Ask HN] What does it mean to be a Tech Lead in the AI era?",
+        "url": "https://news.ycombinator.com/item?id=51017538",
         "points": 13,
-        "comments": 7,
-        "created_at": "2026-12-22T20:06:29.000Z"
-      },
-      {
-        "title": "I do not consent to be governed by AI corporations",
-        "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-        "points": 150,
-        "comments": 26,
-        "created_at": "2026-12-22T19:28:08.000Z"
+        "comments": 6,
+        "created_at": "2026-12-23T02:33:11.000Z"
       }
     ],
     "vibeCoding": [
       {
         "title": "Ask HN: Who is still coding and why?",
         "url": "https://news.ycombinator.com/item?id=51005488",
-        "points": 32,
-        "comments": 56,
+        "points": 46,
+        "comments": 70,
         "created_at": "2026-12-22T12:07:06.000Z"
       },
       {
@@ -118,7 +118,7 @@
         "title": "Ask HN: So, where is all the improvement?",
         "url": "https://news.ycombinator.com/item?id=50993690",
         "points": 325,
-        "comments": 417,
+        "comments": 422,
         "created_at": "2026-12-21T17:27:26.000Z"
       },
       {
@@ -131,10 +131,10 @@
     ],
     "progDb": [
       {
-        "title": "Blood – Programming Language",
+        "title": "The Blood programming language",
         "url": "https://github.com/anomalyco/blood",
-        "points": 205,
-        "comments": 88,
+        "points": 531,
+        "comments": 268,
         "created_at": "2026-12-22T20:37:35.000Z"
       },
       {
