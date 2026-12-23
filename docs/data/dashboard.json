@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-23T13:08:53.408Z",
+  "updatedAt": "2026-12-23T22:35:47.800Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 19.7,
-      "humidity": 27,
-      "wind_kph": 19.3,
-      "weather_code": 3,
-      "weather_desc": "Overcast"
+      "temp_c": 13.5,
+      "humidity": 42,
+      "wind_kph": 24.1,
+      "weather_code": 2,
+      "weather_desc": "Partly cloudy"
     },
     "tomorrow": {
-      "date": "2026-12-24",
-      "temp_max_c": 21.8,
+      "date": "2026-12-25",
+      "temp_max_c": 23.8,
       "temp_min_c": 11.8,
-      "humidity_max": 44,
-      "humidity_min": 24,
-      "wind_kph": 34.8,
+      "humidity_max": 46,
+      "humidity_min": 20,
+      "wind_kph": 26.9,
       "weather_code": 3,
       "weather_desc": "Overcast"
     }
@@ -23,7 +23,7 @@
   "metals": {
     "goldUSD": 3606.27,
     "oilUSD": 79,
-    "updatedAt": "2026-12-23T13:08:53.408Z",
+    "updatedAt": "2026-12-23T22:35:47.800Z",
     "gold24KUSD": 115.94,
     "gold21KUSD": 101.45,
     "gold18KUSD": 86.96,
@@ -64,39 +64,39 @@
   "news": {
     "ai": [
       {
-        "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
-        "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
-        "points": 25,
-        "comments": 21,
-        "created_at": "2026-12-23T11:41:05.000Z"
+        "title": "Sam Altman Calls for Federal AI Agency as Models Surpass Human Intelligence",
+        "url": "https://twitter.com/sama/status/2135841878721589325",
+        "points": 14,
+        "comments": 3,
+        "created_at": "2026-12-23T21:03:47.000Z"
       },
       {
-        "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-        "url": "https://news.ycombinator.com/item?id=51020354",
-        "points": 194,
-        "comments": 111,
-        "created_at": "2026-12-23T08:57:45.000Z"
+        "title": "Anthropic's \"shadow company\" of AI agents",
+        "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+        "points": 53,
+        "comments": 26,
+        "created_at": "2026-12-23T20:58:30.000Z"
       },
       {
-        "title": "Update: Google took down the blog post on AI search and traffic declines",
-        "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-        "points": 30,
-        "comments": 4,
-        "created_at": "2026-12-23T06:40:41.000Z"
+        "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+        "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+        "points": 74,
+        "comments": 39,
+        "created_at": "2026-12-23T19:56:25.000Z"
       },
       {
-        "title": "JP Morgan AI Tracker report [pdf]",
-        "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
-        "points": 39,
-        "comments": 10,
-        "created_at": "2026-12-23T05:03:17.000Z"
+        "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+        "url": "https://gpumart.com/listings",
+        "points": 57,
+        "comments": 87,
+        "created_at": "2026-12-23T19:34:22.000Z"
       },
       {
-        "title": "[Ask HN] What does it mean to be a Tech Lead in the AI era?",
-        "url": "https://news.ycombinator.com/item?id=51017538",
-        "points": 13,
-        "comments": 6,
-        "created_at": "2026-12-23T02:33:11.000Z"
+        "title": "No human or AI has collected our security bounty yet",
+        "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+        "points": 62,
+        "comments": 34,
+        "created_at": "2026-12-23T18:20:05.000Z"
       }
     ],
     "vibeCoding": [
@@ -104,43 +104,50 @@
         "title": "Ask HN: Who is still coding and why?",
         "url": "https://news.ycombinator.com/item?id=51005488",
         "points": 46,
-        "comments": 70,
+        "comments": 73,
         "created_at": "2026-12-22T12:07:06.000Z"
       },
       {
         "title": "Indie dev quits game development after $11 ChatGPT clone copies work",
         "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community",
-        "points": 28,
+        "points": 29,
         "comments": 14,
         "created_at": "2026-12-21T20:12:59.000Z"
       },
       {
         "title": "Ask HN: So, where is all the improvement?",
         "url": "https://news.ycombinator.com/item?id=50993690",
-        "points": 325,
-        "comments": 422,
+        "points": 326,
+        "comments": 424,
         "created_at": "2026-12-21T17:27:26.000Z"
       },
       {
         "title": "Ask HN: What are your predictions for 2027?",
         "url": "https://news.ycombinator.com/item?id=50878976",
         "points": 22,
-        "comments": 13,
+        "comments": 14,
         "created_at": "2026-12-13T17:35:02.000Z"
       }
     ],
     "progDb": [
       {
+        "title": "Turkish crypto exchange which has its HR team writing code, just got hacked",
+        "url": "https://old.reddit.com/r/programming/comments/1yrkqc4/turkish_crypto_exchange_paribu_which_has_its_hr/",
+        "points": 13,
+        "comments": 3,
+        "created_at": "2026-12-23T18:15:57.000Z"
+      },
+      {
         "title": "The Blood programming language",
         "url": "https://github.com/anomalyco/blood",
-        "points": 531,
-        "comments": 268,
+        "points": 594,
+        "comments": 307,
         "created_at": "2026-12-22T20:37:35.000Z"
       },
       {
         "title": "Iskierka – programming language for synthetic data generation",
         "url": "https://github.com/wojfil/iskierka",
-        "points": 111,
+        "points": 112,
         "comments": 11,
         "created_at": "2026-12-20T20:53:11.000Z"
       },
@@ -157,13 +164,6 @@
         "points": 11,
         "comments": 2,
         "created_at": "2026-12-18T01:04:51.000Z"
-      },
-      {
-        "title": "Ask HN: What should one do to take back the control of his life?",
-        "url": "https://news.ycombinator.com/item?id=50934887",
-        "points": 15,
-        "comments": 23,
-        "created_at": "2026-12-17T12:40:55.000Z"
       }
     ]
   }
