@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:17:13.043Z",
+  "updatedAt": "2026-12-24T22:30:34.855Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
@@ -23,7 +23,7 @@
   "metals": {
     "goldUSD": 3616.99,
     "oilUSD": 79,
-    "updatedAt": "2026-12-24T13:17:13.043Z",
+    "updatedAt": "2026-12-24T22:30:34.855Z",
     "gold24KUSD": 116.29,
     "gold21KUSD": 101.75,
     "gold18KUSD": 87.22,
@@ -64,39 +64,39 @@
   "news": {
     "ai": [
       {
-        "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-        "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-        "points": 235,
-        "comments": 158,
-        "created_at": "2026-12-24T11:33:09.000Z"
+        "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+        "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
+        "points": 35,
+        "comments": 13,
+        "created_at": "2026-12-24T18:55:36.000Z"
       },
       {
-        "title": "McKinsey curbs 'mindless' AI spending by consultants as costs soar",
-        "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b",
+        "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+        "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+        "points": 50,
+        "comments": 16,
+        "created_at": "2026-12-24T17:17:48.000Z"
+      },
+      {
+        "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+        "url": "https://news.ycombinator.com/item?id=51039208",
+        "points": 116,
+        "comments": 121,
+        "created_at": "2026-12-24T15:58:39.000Z"
+      },
+      {
+        "title": "I'm an AI Researcher. I Had AI Psychosis",
+        "url": "https://thewalrus.ca/ai-psychosis/",
+        "points": 45,
+        "comments": 43,
+        "created_at": "2026-12-24T15:18:54.000Z"
+      },
+      {
+        "title": "Meta employees knew AI answers might 'drive traffic away from publishers'",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
         "points": 12,
-        "comments": 3,
-        "created_at": "2026-12-24T11:16:44.000Z"
-      },
-      {
-        "title": "OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race",
-        "url": "https://www.firstpost.com/tech/openai-meta-executives-hire-astrologers-and-witches-to-gain-an-edge-in-ai-race-report-14068491.html",
-        "points": 22,
-        "comments": 12,
-        "created_at": "2026-12-24T06:01:36.000Z"
-      },
-      {
-        "title": "AI flags more than 250,000 suspicious cancer research papers",
-        "url": "https://www.sciencedaily.com/releases/2026/07/260714225538.htm",
-        "points": 29,
-        "comments": 5,
-        "created_at": "2026-12-23T22:27:27.000Z"
-      },
-      {
-        "title": "Sam Altman Calls for Federal AI Agency as Models Surpass Human Intelligence",
-        "url": "https://twitter.com/sama/status/2135841878721589325",
-        "points": 19,
         "comments": 4,
-        "created_at": "2026-12-23T21:03:47.000Z"
+        "created_at": "2026-12-24T14:55:51.000Z"
       }
     ],
     "vibeCoding": [
@@ -104,7 +104,7 @@
         "title": "Ask HN: Who is still coding and why?",
         "url": "https://news.ycombinator.com/item?id=51005488",
         "points": 47,
-        "comments": 75,
+        "comments": 76,
         "created_at": "2026-12-22T12:07:06.000Z"
       },
       {
@@ -117,8 +117,8 @@
       {
         "title": "Ask HN: So, where is all the improvement?",
         "url": "https://news.ycombinator.com/item?id=50993690",
-        "points": 326,
-        "comments": 425,
+        "points": 327,
+        "comments": 426,
         "created_at": "2026-12-21T17:27:26.000Z"
       },
       {
@@ -140,8 +140,8 @@
       {
         "title": "The Blood programming language",
         "url": "https://github.com/anomalyco/blood",
-        "points": 607,
-        "comments": 314,
+        "points": 620,
+        "comments": 318,
         "created_at": "2026-12-22T20:37:35.000Z"
       },
       {
