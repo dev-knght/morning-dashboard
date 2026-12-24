@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-23T22:35:47.800Z",
+  "updatedAt": "2026-12-24T13:17:13.043Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 13.5,
-      "humidity": 42,
-      "wind_kph": 24.1,
-      "weather_code": 2,
-      "weather_desc": "Partly cloudy"
+      "temp_c": 20.4,
+      "humidity": 26,
+      "wind_kph": 24.5,
+      "weather_code": 3,
+      "weather_desc": "Overcast"
     },
     "tomorrow": {
       "date": "2026-12-25",
-      "temp_max_c": 23.8,
-      "temp_min_c": 11.8,
-      "humidity_max": 46,
-      "humidity_min": 20,
-      "wind_kph": 26.9,
+      "temp_max_c": 23.7,
+      "temp_min_c": 12.1,
+      "humidity_max": 44,
+      "humidity_min": 19,
+      "wind_kph": 25.3,
       "weather_code": 3,
       "weather_desc": "Overcast"
     }
   },
   "metals": {
-    "goldUSD": 3606.27,
+    "goldUSD": 3616.99,
     "oilUSD": 79,
-    "updatedAt": "2026-12-23T22:35:47.800Z",
-    "gold24KUSD": 115.94,
-    "gold21KUSD": 101.45,
-    "gold18KUSD": 86.96,
-    "gold24KJD": 82.2,
-    "gold21KJD": 71.93,
-    "gold18KJD": 61.65
+    "updatedAt": "2026-12-24T13:17:13.043Z",
+    "gold24KUSD": 116.29,
+    "gold21KUSD": 101.75,
+    "gold18KUSD": 87.22,
+    "gold24KJD": 82.45,
+    "gold21KJD": 72.14,
+    "gold18KJD": 61.84
   },
   "exchange": {
     "JOD": 0.709
   },
   "prayer": {
-    "fajr": "06:21",
-    "maghrib": "17:37",
-    "date": "23 Dec 2023"
+    "fajr": "06:22",
+    "maghrib": "17:38",
+    "date": "24 Dec 2024"
   },
   "events": [
     {
@@ -64,47 +64,47 @@
   "news": {
     "ai": [
       {
+        "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+        "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+        "points": 235,
+        "comments": 158,
+        "created_at": "2026-12-24T11:33:09.000Z"
+      },
+      {
+        "title": "McKinsey curbs 'mindless' AI spending by consultants as costs soar",
+        "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b",
+        "points": 12,
+        "comments": 3,
+        "created_at": "2026-12-24T11:16:44.000Z"
+      },
+      {
+        "title": "OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race",
+        "url": "https://www.firstpost.com/tech/openai-meta-executives-hire-astrologers-and-witches-to-gain-an-edge-in-ai-race-report-14068491.html",
+        "points": 22,
+        "comments": 12,
+        "created_at": "2026-12-24T06:01:36.000Z"
+      },
+      {
+        "title": "AI flags more than 250,000 suspicious cancer research papers",
+        "url": "https://www.sciencedaily.com/releases/2026/07/260714225538.htm",
+        "points": 29,
+        "comments": 5,
+        "created_at": "2026-12-23T22:27:27.000Z"
+      },
+      {
         "title": "Sam Altman Calls for Federal AI Agency as Models Surpass Human Intelligence",
         "url": "https://twitter.com/sama/status/2135841878721589325",
-        "points": 14,
-        "comments": 3,
+        "points": 19,
+        "comments": 4,
         "created_at": "2026-12-23T21:03:47.000Z"
-      },
-      {
-        "title": "Anthropic's \"shadow company\" of AI agents",
-        "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-        "points": 53,
-        "comments": 26,
-        "created_at": "2026-12-23T20:58:30.000Z"
-      },
-      {
-        "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-        "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-        "points": 74,
-        "comments": 39,
-        "created_at": "2026-12-23T19:56:25.000Z"
-      },
-      {
-        "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
-        "url": "https://gpumart.com/listings",
-        "points": 57,
-        "comments": 87,
-        "created_at": "2026-12-23T19:34:22.000Z"
-      },
-      {
-        "title": "No human or AI has collected our security bounty yet",
-        "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
-        "points": 62,
-        "comments": 34,
-        "created_at": "2026-12-23T18:20:05.000Z"
       }
     ],
     "vibeCoding": [
       {
         "title": "Ask HN: Who is still coding and why?",
         "url": "https://news.ycombinator.com/item?id=51005488",
-        "points": 46,
-        "comments": 73,
+        "points": 47,
+        "comments": 75,
         "created_at": "2026-12-22T12:07:06.000Z"
       },
       {
@@ -118,7 +118,7 @@
         "title": "Ask HN: So, where is all the improvement?",
         "url": "https://news.ycombinator.com/item?id=50993690",
         "points": 326,
-        "comments": 424,
+        "comments": 425,
         "created_at": "2026-12-21T17:27:26.000Z"
       },
       {
@@ -133,15 +133,15 @@
       {
         "title": "Turkish crypto exchange which has its HR team writing code, just got hacked",
         "url": "https://old.reddit.com/r/programming/comments/1yrkqc4/turkish_crypto_exchange_paribu_which_has_its_hr/",
-        "points": 13,
+        "points": 14,
         "comments": 3,
         "created_at": "2026-12-23T18:15:57.000Z"
       },
       {
         "title": "The Blood programming language",
         "url": "https://github.com/anomalyco/blood",
-        "points": 594,
-        "comments": 307,
+        "points": 607,
+        "comments": 314,
         "created_at": "2026-12-22T20:37:35.000Z"
       },
       {
