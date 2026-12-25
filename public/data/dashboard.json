@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-25T13:05:48.628Z",
+  "updatedAt": "2026-12-25T22:29:44.294Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 23.2,
-      "humidity": 21,
-      "wind_kph": 9.4,
+      "temp_c": 12.8,
+      "humidity": 33,
+      "wind_kph": 8,
       "weather_code": 0,
       "weather_desc": "Clear sky"
     },
     "tomorrow": {
-      "date": "2026-12-26",
-      "temp_max_c": 16.7,
-      "temp_min_c": 9.6,
-      "humidity_max": 88,
-      "humidity_min": 39,
-      "wind_kph": 16.3,
+      "date": "2026-12-27",
+      "temp_max_c": 18.6,
+      "temp_min_c": 7.1,
+      "humidity_max": 97,
+      "humidity_min": 50,
+      "wind_kph": 12.1,
       "weather_code": 3,
       "weather_desc": "Overcast"
     }
@@ -23,7 +23,7 @@
   "metals": {
     "goldUSD": 3636.74,
     "oilUSD": 79,
-    "updatedAt": "2026-12-25T13:05:48.628Z",
+    "updatedAt": "2026-12-25T22:29:44.295Z",
     "gold24KUSD": 116.92,
     "gold21KUSD": 102.31,
     "gold18KUSD": 87.69,
@@ -64,46 +64,46 @@
   "news": {
     "ai": [
       {
-        "title": "A full 0-click AirDrop chain from a TLS bug",
-        "url": "https://calif.io/research/airdrop",
-        "points": 362,
-        "comments": 107,
-        "created_at": "2026-12-24T21:42:31.000Z"
+        "title": "Pope Leo's Christmas message: 'Wake-up call' needed on AI",
+        "url": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
+        "points": 25,
+        "comments": 21,
+        "created_at": "2026-12-25T18:29:40.000Z"
       },
       {
-        "title": "Tell HN: Merry Christmas",
-        "url": "https://news.ycombinator.com/item?id=51042923",
-        "points": 126,
-        "comments": 3,
-        "created_at": "2026-12-24T21:21:53.000Z"
+        "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+        "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+        "points": 29,
+        "comments": 1,
+        "created_at": "2026-12-25T17:35:19.000Z"
       },
       {
-        "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
-        "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
-        "points": 54,
-        "comments": 30,
-        "created_at": "2026-12-24T18:55:36.000Z"
+        "title": "Ask HN: What would make you participate in an AI-at-home?",
+        "url": "https://news.ycombinator.com/item?id=51051232",
+        "points": 11,
+        "comments": 8,
+        "created_at": "2026-12-25T16:46:04.000Z"
       },
       {
-        "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
-        "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
-        "points": 74,
-        "comments": 22,
-        "created_at": "2026-12-24T17:17:48.000Z"
+        "title": "AI Is an Anti-Tool",
+        "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+        "points": 50,
+        "comments": 34,
+        "created_at": "2026-12-25T16:21:01.000Z"
       },
       {
-        "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-        "url": "https://news.ycombinator.com/item?id=51039208",
-        "points": 133,
-        "comments": 127,
-        "created_at": "2026-12-24T15:58:39.000Z"
+        "title": "The impact of Elon Musk's aid cuts is beginning to emerge",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/23/elon-musk-usaid-cuts-deaths-accountable",
+        "points": 21,
+        "comments": 1,
+        "created_at": "2026-12-25T16:14:03.000Z"
       }
     ],
     "vibeCoding": [
       {
         "title": "Ask HN: Who is still coding and why?",
         "url": "https://news.ycombinator.com/item?id=51005488",
-        "points": 48,
+        "points": 49,
         "comments": 78,
         "created_at": "2026-12-22T12:07:06.000Z"
       },
@@ -131,6 +131,20 @@
     ],
     "progDb": [
       {
+        "title": "What makes a quantum programming language?",
+        "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+        "points": 32,
+        "comments": 6,
+        "created_at": "2026-12-25T17:59:16.000Z"
+      },
+      {
+        "title": "Ask HN: How on Earth do you begin to study for staff interviews?",
+        "url": "https://news.ycombinator.com/item?id=51046492",
+        "points": 12,
+        "comments": 0,
+        "created_at": "2026-12-25T05:45:37.000Z"
+      },
+      {
         "title": "Turkish crypto exchange which has its HR team writing code, just got hacked",
         "url": "https://old.reddit.com/r/programming/comments/1yrkqc4/turkish_crypto_exchange_paribu_which_has_its_hr/",
         "points": 14,
@@ -140,7 +154,7 @@
       {
         "title": "The Blood programming language",
         "url": "https://github.com/anomalyco/blood",
-        "points": 623,
+        "points": 626,
         "comments": 318,
         "created_at": "2026-12-22T20:37:35.000Z"
       },
@@ -150,20 +164,6 @@
         "points": 112,
         "comments": 11,
         "created_at": "2026-12-20T20:53:11.000Z"
-      },
-      {
-        "title": "Pattern Matching for C++29",
-        "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/",
-        "points": 65,
-        "comments": 39,
-        "created_at": "2026-12-18T08:48:03.000Z"
-      },
-      {
-        "title": "Long Live Lean and Assembly!",
-        "url": "https://kim-em.github.io/blog/2026-12-15-programming-languages-are-dead-long-live-lean--assembly/",
-        "points": 11,
-        "comments": 2,
-        "created_at": "2026-12-18T01:04:51.000Z"
       }
     ]
   }
