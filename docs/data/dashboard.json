@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-27T12:42:26.392Z",
+  "updatedAt": "2026-12-27T21:54:01.255Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 19.3,
-      "humidity": 41,
-      "wind_kph": 11.4,
+      "temp_c": 9.6,
+      "humidity": 81,
+      "wind_kph": 3.2,
       "weather_code": 1,
       "weather_desc": "Mainly clear"
     },
     "tomorrow": {
-      "date": "2026-12-28",
-      "temp_max_c": 11.7,
-      "temp_min_c": 9.7,
-      "humidity_max": 91,
-      "humidity_min": 59,
-      "wind_kph": 30.4,
+      "date": "2026-12-29",
+      "temp_max_c": 12.5,
+      "temp_min_c": 9.3,
+      "humidity_max": 94,
+      "humidity_min": 72,
+      "wind_kph": 19.7,
       "weather_code": 80,
       "weather_desc": "Slight rain showers"
     }
@@ -23,7 +23,7 @@
   "metals": {
     "goldUSD": 3636.86,
     "oilUSD": 79,
-    "updatedAt": "2026-12-27T12:42:26.392Z",
+    "updatedAt": "2026-12-27T21:54:01.255Z",
     "gold24KUSD": 116.93,
     "gold21KUSD": 102.31,
     "gold18KUSD": 87.7,
@@ -64,39 +64,39 @@
   "news": {
     "ai": [
       {
-        "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-        "url": "https://www.nippon.com/en/articles/-/58275",
-        "points": 156,
-        "comments": 107,
-        "created_at": "2026-12-27T09:16:39.000Z"
+        "title": "You Had No Taste Before AI",
+        "url": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai/",
+        "points": 31,
+        "comments": 14,
+        "created_at": "2026-12-27T19:57:12.000Z"
       },
       {
-        "title": "PlayStation's new policy allows AI training on player-data and no opt out [video",
-        "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
-        "points": 15,
-        "comments": 2,
-        "created_at": "2026-12-27T09:10:31.000Z"
+        "title": "AI debt insurance cost surges to record level",
+        "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+        "points": 85,
+        "comments": 29,
+        "created_at": "2026-12-27T19:28:49.000Z"
       },
       {
-        "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-        "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-        "points": 69,
-        "comments": 30,
-        "created_at": "2026-12-27T04:46:00.000Z"
+        "title": "Things AI won't do in 2027",
+        "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+        "points": 90,
+        "comments": 81,
+        "created_at": "2026-12-27T19:18:59.000Z"
       },
       {
-        "title": "Hater's Guide to the AI Bubble",
-        "url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/",
-        "points": 23,
-        "comments": 9,
-        "created_at": "2026-12-27T03:27:47.000Z"
+        "title": "Ask HN: What's with the AI psychosis psyop on this forum these days?",
+        "url": "https://news.ycombinator.com/item?id=51076993",
+        "points": 25,
+        "comments": 22,
+        "created_at": "2026-12-27T19:03:14.000Z"
       },
       {
-        "title": "Ask HN: How Would AI Smell?",
-        "url": "https://news.ycombinator.com/item?id=51069669",
-        "points": 68,
-        "comments": 76,
-        "created_at": "2026-12-27T02:48:26.000Z"
+        "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "points": 302,
+        "comments": 218,
+        "created_at": "2026-12-27T13:29:24.000Z"
       }
     ],
     "vibeCoding": [
@@ -104,7 +104,7 @@
         "title": "Ask HN: Who is still coding and why?",
         "url": "https://news.ycombinator.com/item?id=51005488",
         "points": 49,
-        "comments": 79,
+        "comments": 80,
         "created_at": "2026-12-22T12:07:06.000Z"
       },
       {
@@ -120,28 +120,21 @@
         "points": 328,
         "comments": 426,
         "created_at": "2026-12-21T17:27:26.000Z"
-      },
-      {
-        "title": "Ask HN: What are your predictions for 2027?",
-        "url": "https://news.ycombinator.com/item?id=50878976",
-        "points": 22,
-        "comments": 14,
-        "created_at": "2026-12-13T17:35:02.000Z"
       }
     ],
     "progDb": [
       {
         "title": "Dither is a programming language for creative coding",
         "url": "https://dither-lang.netlify.app/",
-        "points": 108,
-        "comments": 24,
+        "points": 180,
+        "comments": 47,
         "created_at": "2026-12-27T03:57:34.000Z"
       },
       {
         "title": "Ask HN: What is with the whole stop reading code posts?",
         "url": "https://news.ycombinator.com/item?id=51063238",
-        "points": 317,
-        "comments": 302,
+        "points": 339,
+        "comments": 319,
         "created_at": "2026-12-26T16:42:17.000Z"
       },
       {
