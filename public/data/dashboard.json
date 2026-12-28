@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-27T21:54:01.255Z",
+  "updatedAt": "2026-12-28T15:39:07.189Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 9.6,
-      "humidity": 81,
-      "wind_kph": 3.2,
-      "weather_code": 1,
-      "weather_desc": "Mainly clear"
+      "temp_c": 10.6,
+      "humidity": 93,
+      "wind_kph": 23.1,
+      "weather_code": 80,
+      "weather_desc": "Slight rain showers"
     },
     "tomorrow": {
       "date": "2026-12-29",
-      "temp_max_c": 12.5,
-      "temp_min_c": 9.3,
-      "humidity_max": 94,
-      "humidity_min": 72,
-      "wind_kph": 19.7,
+      "temp_max_c": 12.2,
+      "temp_min_c": 9.7,
+      "humidity_max": 92,
+      "humidity_min": 76,
+      "wind_kph": 18.9,
       "weather_code": 80,
       "weather_desc": "Slight rain showers"
     }
   },
   "metals": {
-    "goldUSD": 3636.86,
+    "goldUSD": 3623.82,
     "oilUSD": 79,
-    "updatedAt": "2026-12-27T21:54:01.255Z",
-    "gold24KUSD": 116.93,
-    "gold21KUSD": 102.31,
-    "gold18KUSD": 87.7,
-    "gold24KJD": 82.9,
-    "gold21KJD": 72.54,
-    "gold18KJD": 62.18
+    "updatedAt": "2026-12-28T15:39:07.189Z",
+    "gold24KUSD": 116.51,
+    "gold21KUSD": 101.94,
+    "gold18KUSD": 87.38,
+    "gold24KJD": 82.6,
+    "gold21KJD": 72.28,
+    "gold18KJD": 61.95
   },
   "exchange": {
     "JOD": 0.709
   },
   "prayer": {
     "fajr": "06:23",
-    "maghrib": "17:39",
-    "date": "27 Dec 2027"
+    "maghrib": "17:41",
+    "date": "28 Dec 2028"
   },
   "events": [
     {
@@ -64,39 +64,39 @@
   "news": {
     "ai": [
       {
-        "title": "You Had No Taste Before AI",
-        "url": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai/",
-        "points": 31,
-        "comments": 14,
-        "created_at": "2026-12-27T19:57:12.000Z"
+        "title": "AI will go down as the worst invention by humankind",
+        "url": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/",
+        "points": 40,
+        "comments": 43,
+        "created_at": "2026-12-28T13:25:04.000Z"
       },
       {
-        "title": "AI debt insurance cost surges to record level",
-        "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-        "points": 85,
-        "comments": 29,
-        "created_at": "2026-12-27T19:28:49.000Z"
+        "title": "SomebodyGPT – Humans Replace AI",
+        "url": "https://somebodygpt.com/",
+        "points": 196,
+        "comments": 100,
+        "created_at": "2026-12-28T12:39:41.000Z"
       },
       {
-        "title": "Things AI won't do in 2027",
-        "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
-        "points": 90,
-        "comments": 81,
-        "created_at": "2026-12-27T19:18:59.000Z"
+        "title": "The Fault Lines Under the AI Boom",
+        "url": "https://www.innerkore.com/blog/ai-boom-fault-lines/",
+        "points": 13,
+        "comments": 3,
+        "created_at": "2026-12-28T09:15:47.000Z"
       },
       {
-        "title": "Ask HN: What's with the AI psychosis psyop on this forum these days?",
-        "url": "https://news.ycombinator.com/item?id=51076993",
-        "points": 25,
-        "comments": 22,
-        "created_at": "2026-12-27T19:03:14.000Z"
+        "title": "I'm Exhausted",
+        "url": "https://news.ycombinator.com/item?id=51083345",
+        "points": 1631,
+        "comments": 651,
+        "created_at": "2026-12-28T07:38:47.000Z"
       },
       {
-        "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-        "points": 302,
-        "comments": 218,
-        "created_at": "2026-12-27T13:29:24.000Z"
+        "title": "Ask HN: What does AI 2.0 look like?",
+        "url": "https://news.ycombinator.com/item?id=51082303",
+        "points": 17,
+        "comments": 28,
+        "created_at": "2026-12-28T05:26:04.000Z"
       }
     ],
     "vibeCoding": [
@@ -104,7 +104,7 @@
         "title": "Ask HN: Who is still coding and why?",
         "url": "https://news.ycombinator.com/item?id=51005488",
         "points": 49,
-        "comments": 80,
+        "comments": 81,
         "created_at": "2026-12-22T12:07:06.000Z"
       },
       {
@@ -124,23 +124,30 @@
     ],
     "progDb": [
       {
+        "title": "Ask HN: Do you have a favorite AI model for programming? Why?",
+        "url": "https://news.ycombinator.com/item?id=51072284",
+        "points": 12,
+        "comments": 10,
+        "created_at": "2026-12-27T10:05:26.000Z"
+      },
+      {
         "title": "Dither is a programming language for creative coding",
         "url": "https://dither-lang.netlify.app/",
-        "points": 180,
-        "comments": 47,
+        "points": 202,
+        "comments": 49,
         "created_at": "2026-12-27T03:57:34.000Z"
       },
       {
         "title": "Ask HN: What is with the whole stop reading code posts?",
         "url": "https://news.ycombinator.com/item?id=51063238",
-        "points": 339,
-        "comments": 319,
+        "points": 356,
+        "comments": 328,
         "created_at": "2026-12-26T16:42:17.000Z"
       },
       {
         "title": "What makes a quantum programming language?",
         "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
-        "points": 62,
+        "points": 63,
         "comments": 13,
         "created_at": "2026-12-25T17:59:16.000Z"
       },
@@ -150,13 +157,6 @@
         "points": 15,
         "comments": 3,
         "created_at": "2026-12-25T05:45:37.000Z"
-      },
-      {
-        "title": "Turkish crypto exchange which has its HR team writing code, just got hacked",
-        "url": "https://old.reddit.com/r/programming/comments/1yrkqc4/turkish_crypto_exchange_paribu_which_has_its_hr/",
-        "points": 14,
-        "comments": 3,
-        "created_at": "2026-12-23T18:15:57.000Z"
       }
     ]
   }
