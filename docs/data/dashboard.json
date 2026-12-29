@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-29T01:30:29.060Z",
+  "updatedAt": "2026-12-29T14:35:43.695Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 9.9,
+      "temp_c": 10.6,
       "humidity": 92,
-      "wind_kph": 12.6,
-      "weather_code": 80,
-      "weather_desc": "Slight rain showers"
+      "wind_kph": 15.2,
+      "weather_code": 3,
+      "weather_desc": "Overcast"
     },
     "tomorrow": {
       "date": "2026-12-30",
-      "temp_max_c": 12.6,
-      "temp_min_c": 8.3,
-      "humidity_max": 96,
-      "humidity_min": 70,
-      "wind_kph": 23.1,
+      "temp_max_c": 12.8,
+      "temp_min_c": 8.5,
+      "humidity_max": 95,
+      "humidity_min": 62,
+      "wind_kph": 25.9,
       "weather_code": 80,
       "weather_desc": "Slight rain showers"
     }
@@ -23,7 +23,7 @@
   "metals": {
     "goldUSD": 3603.47,
     "oilUSD": 79,
-    "updatedAt": "2026-12-29T01:30:29.060Z",
+    "updatedAt": "2026-12-29T14:35:43.695Z",
     "gold24KUSD": 115.85,
     "gold21KUSD": 101.37,
     "gold18KUSD": 86.89,
@@ -64,47 +64,47 @@
   "news": {
     "ai": [
       {
-        "title": "American companies must protect 'open-weight' AI from regulatory capture",
-        "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
-        "points": 15,
-        "comments": 2,
-        "created_at": "2026-12-28T23:38:45.000Z"
+        "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+        "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+        "points": 327,
+        "comments": 191,
+        "created_at": "2026-12-29T11:37:46.000Z"
       },
       {
-        "title": "AI is becoming a second brain at the expense of your first one",
-        "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
-        "points": 25,
-        "comments": 10,
-        "created_at": "2026-12-28T21:00:54.000Z"
+        "title": "UK jobs being 'devoured' by AI",
+        "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+        "points": 58,
+        "comments": 88,
+        "created_at": "2026-12-29T10:41:16.000Z"
       },
       {
-        "title": "RedClaw, an open-source red team for AI agents",
-        "url": "https://github.com/1clawAI/redclaw",
+        "title": "AI is making everything sound the same",
+        "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+        "points": 142,
+        "comments": 77,
+        "created_at": "2026-12-29T05:47:47.000Z"
+      },
+      {
+        "title": "Every \"rogue AI\" incident was prompted to go rogue",
+        "url": "https://emeraldbook.org/news/dec-2526-2/",
+        "points": 400,
+        "comments": 203,
+        "created_at": "2026-12-29T04:13:21.000Z"
+      },
+      {
+        "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+        "url": "https://omalled.com/projects/apps/uncraq/",
         "points": 12,
-        "comments": 3,
-        "created_at": "2026-12-28T20:32:51.000Z"
-      },
-      {
-        "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
-        "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
-        "points": 29,
-        "comments": 1,
-        "created_at": "2026-12-28T20:15:36.000Z"
-      },
-      {
-        "title": "Mistral AI discloses breach, asks users to rotate credentials",
-        "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-        "points": 144,
-        "comments": 24,
-        "created_at": "2026-12-28T18:06:20.000Z"
+        "comments": 2,
+        "created_at": "2026-12-29T00:28:19.000Z"
       }
     ],
     "vibeCoding": [
       {
         "title": "Doomerism is more exhausting than AI",
         "url": "https://news.ycombinator.com/item?id=51089986",
-        "points": 61,
-        "comments": 42,
+        "points": 65,
+        "comments": 43,
         "created_at": "2026-12-28T16:29:37.000Z"
       },
       {
@@ -140,37 +140,37 @@
       {
         "title": "Why is everyone excited to be unemployed?",
         "url": "https://foal.neocities.org/post/llm_programming",
-        "points": 71,
-        "comments": 95,
+        "points": 92,
+        "comments": 102,
         "created_at": "2026-12-28T18:39:27.000Z"
+      },
+      {
+        "title": "Are the Pelicans Unique?",
+        "url": "https://www.justindfuller.com/programming/are-the-pelicans-unique",
+        "points": 11,
+        "comments": 5,
+        "created_at": "2026-12-28T16:19:28.000Z"
       },
       {
         "title": "Ask HN: Do you have a favorite AI model for programming? Why?",
         "url": "https://news.ycombinator.com/item?id=51072284",
-        "points": 12,
+        "points": 14,
         "comments": 10,
         "created_at": "2026-12-27T10:05:26.000Z"
       },
       {
         "title": "Dither is a programming language for creative coding",
         "url": "https://dither-lang.netlify.app/",
-        "points": 203,
+        "points": 204,
         "comments": 49,
         "created_at": "2026-12-27T03:57:34.000Z"
       },
       {
         "title": "Lockfree Programming: A Mental Model",
         "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
-        "points": 34,
-        "comments": 7,
+        "points": 186,
+        "comments": 53,
         "created_at": "2026-12-27T02:22:32.000Z"
-      },
-      {
-        "title": "Ask HN: What is with the whole stop reading code posts?",
-        "url": "https://news.ycombinator.com/item?id=51063238",
-        "points": 357,
-        "comments": 333,
-        "created_at": "2026-12-26T16:42:17.000Z"
       }
     ]
   }
