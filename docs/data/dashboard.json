@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-29T14:35:43.695Z",
+  "updatedAt": "2026-12-29T23:07:13.566Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 10.6,
+      "temp_c": 9.6,
       "humidity": 92,
-      "wind_kph": 15.2,
-      "weather_code": 3,
-      "weather_desc": "Overcast"
-    },
-    "tomorrow": {
-      "date": "2026-12-30",
-      "temp_max_c": 12.8,
-      "temp_min_c": 8.5,
-      "humidity_max": 95,
-      "humidity_min": 62,
-      "wind_kph": 25.9,
+      "wind_kph": 4.8,
       "weather_code": 80,
       "weather_desc": "Slight rain showers"
+    },
+    "tomorrow": {
+      "date": "2026-12-31",
+      "temp_max_c": 12.8,
+      "temp_min_c": 7.2,
+      "humidity_max": 86,
+      "humidity_min": 62,
+      "wind_kph": 18.3,
+      "weather_code": 2,
+      "weather_desc": "Partly cloudy"
     }
   },
   "metals": {
     "goldUSD": 3603.47,
     "oilUSD": 79,
-    "updatedAt": "2026-12-29T14:35:43.695Z",
+    "updatedAt": "2026-12-29T23:07:13.566Z",
     "gold24KUSD": 115.85,
     "gold21KUSD": 101.37,
     "gold18KUSD": 86.89,
@@ -64,46 +64,46 @@
   "news": {
     "ai": [
       {
-        "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-        "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-        "points": 327,
-        "comments": 191,
-        "created_at": "2026-12-29T11:37:46.000Z"
+        "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+        "url": "https://news.ycombinator.com/item?id=51109643",
+        "points": 55,
+        "comments": 36,
+        "created_at": "2026-12-29T20:40:52.000Z"
       },
       {
-        "title": "UK jobs being 'devoured' by AI",
-        "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
-        "points": 58,
-        "comments": 88,
-        "created_at": "2026-12-29T10:41:16.000Z"
+        "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+        "url": "https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai",
+        "points": 28,
+        "comments": 6,
+        "created_at": "2026-12-29T20:25:42.000Z"
       },
       {
-        "title": "AI is making everything sound the same",
-        "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
-        "points": 142,
-        "comments": 77,
-        "created_at": "2026-12-29T05:47:47.000Z"
-      },
-      {
-        "title": "Every \"rogue AI\" incident was prompted to go rogue",
-        "url": "https://emeraldbook.org/news/dec-2526-2/",
-        "points": 400,
-        "comments": 203,
-        "created_at": "2026-12-29T04:13:21.000Z"
-      },
-      {
-        "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-        "url": "https://omalled.com/projects/apps/uncraq/",
-        "points": 12,
+        "title": "The Real AI Misalignment Problem Is Capitalism",
+        "url": "https://jacobin.com/2026/11/ai-anthropic-openai-alignment-capitalism-exploitation",
+        "points": 17,
         "comments": 2,
-        "created_at": "2026-12-29T00:28:19.000Z"
+        "created_at": "2026-12-29T20:24:02.000Z"
+      },
+      {
+        "title": "Math's 'grand unified theory' may be partly solved thanks to AI",
+        "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
+        "points": 11,
+        "comments": 0,
+        "created_at": "2026-12-29T20:17:43.000Z"
+      },
+      {
+        "title": "AI bosses Musk, Altman to face Congress under heightened Democratic scrutiny",
+        "url": "https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29/",
+        "points": 11,
+        "comments": 1,
+        "created_at": "2026-12-29T19:56:54.000Z"
       }
     ],
     "vibeCoding": [
       {
         "title": "Doomerism is more exhausting than AI",
         "url": "https://news.ycombinator.com/item?id=51089986",
-        "points": 65,
+        "points": 66,
         "comments": 43,
         "created_at": "2026-12-28T16:29:37.000Z"
       },
@@ -118,7 +118,7 @@
         "title": "Ask HN: Who is still coding and why?",
         "url": "https://news.ycombinator.com/item?id=51005488",
         "points": 49,
-        "comments": 81,
+        "comments": 82,
         "created_at": "2026-12-22T12:07:06.000Z"
       },
       {
@@ -132,7 +132,7 @@
         "title": "Ask HN: So, where is all the improvement?",
         "url": "https://news.ycombinator.com/item?id=50993690",
         "points": 329,
-        "comments": 426,
+        "comments": 427,
         "created_at": "2026-12-21T17:27:26.000Z"
       }
     ],
@@ -140,8 +140,8 @@
       {
         "title": "Why is everyone excited to be unemployed?",
         "url": "https://foal.neocities.org/post/llm_programming",
-        "points": 92,
-        "comments": 102,
+        "points": 98,
+        "comments": 106,
         "created_at": "2026-12-28T18:39:27.000Z"
       },
       {
@@ -161,15 +161,15 @@
       {
         "title": "Dither is a programming language for creative coding",
         "url": "https://dither-lang.netlify.app/",
-        "points": 204,
+        "points": 205,
         "comments": 49,
         "created_at": "2026-12-27T03:57:34.000Z"
       },
       {
         "title": "Lockfree Programming: A Mental Model",
         "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
-        "points": 186,
-        "comments": 53,
+        "points": 217,
+        "comments": 75,
         "created_at": "2026-12-27T02:22:32.000Z"
       }
     ]
