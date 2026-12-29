@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-28T15:39:07.189Z",
+  "updatedAt": "2026-12-29T01:30:29.060Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 10.6,
-      "humidity": 93,
-      "wind_kph": 23.1,
+      "temp_c": 9.9,
+      "humidity": 92,
+      "wind_kph": 12.6,
       "weather_code": 80,
       "weather_desc": "Slight rain showers"
     },
     "tomorrow": {
-      "date": "2026-12-29",
-      "temp_max_c": 12.2,
-      "temp_min_c": 9.7,
-      "humidity_max": 92,
-      "humidity_min": 76,
-      "wind_kph": 18.9,
+      "date": "2026-12-30",
+      "temp_max_c": 12.6,
+      "temp_min_c": 8.3,
+      "humidity_max": 96,
+      "humidity_min": 70,
+      "wind_kph": 23.1,
       "weather_code": 80,
       "weather_desc": "Slight rain showers"
     }
   },
   "metals": {
-    "goldUSD": 3623.82,
+    "goldUSD": 3603.47,
     "oilUSD": 79,
-    "updatedAt": "2026-12-28T15:39:07.189Z",
-    "gold24KUSD": 116.51,
-    "gold21KUSD": 101.94,
-    "gold18KUSD": 87.38,
-    "gold24KJD": 82.6,
-    "gold21KJD": 72.28,
-    "gold18KJD": 61.95
+    "updatedAt": "2026-12-29T01:30:29.060Z",
+    "gold24KUSD": 115.85,
+    "gold21KUSD": 101.37,
+    "gold18KUSD": 86.89,
+    "gold24KJD": 82.14,
+    "gold21KJD": 71.87,
+    "gold18KJD": 61.61
   },
   "exchange": {
     "JOD": 0.709
   },
   "prayer": {
-    "fajr": "06:23",
+    "fajr": "06:24",
     "maghrib": "17:41",
-    "date": "28 Dec 2028"
+    "date": "29 Dec 2029"
   },
   "events": [
     {
@@ -64,42 +64,56 @@
   "news": {
     "ai": [
       {
-        "title": "AI will go down as the worst invention by humankind",
-        "url": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/",
-        "points": 40,
-        "comments": 43,
-        "created_at": "2026-12-28T13:25:04.000Z"
+        "title": "American companies must protect 'open-weight' AI from regulatory capture",
+        "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+        "points": 15,
+        "comments": 2,
+        "created_at": "2026-12-28T23:38:45.000Z"
       },
       {
-        "title": "SomebodyGPT – Humans Replace AI",
-        "url": "https://somebodygpt.com/",
-        "points": 196,
-        "comments": 100,
-        "created_at": "2026-12-28T12:39:41.000Z"
+        "title": "AI is becoming a second brain at the expense of your first one",
+        "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
+        "points": 25,
+        "comments": 10,
+        "created_at": "2026-12-28T21:00:54.000Z"
       },
       {
-        "title": "The Fault Lines Under the AI Boom",
-        "url": "https://www.innerkore.com/blog/ai-boom-fault-lines/",
-        "points": 13,
+        "title": "RedClaw, an open-source red team for AI agents",
+        "url": "https://github.com/1clawAI/redclaw",
+        "points": 12,
         "comments": 3,
-        "created_at": "2026-12-28T09:15:47.000Z"
+        "created_at": "2026-12-28T20:32:51.000Z"
       },
       {
-        "title": "I'm Exhausted",
-        "url": "https://news.ycombinator.com/item?id=51083345",
-        "points": 1631,
-        "comments": 651,
-        "created_at": "2026-12-28T07:38:47.000Z"
+        "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+        "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+        "points": 29,
+        "comments": 1,
+        "created_at": "2026-12-28T20:15:36.000Z"
       },
       {
-        "title": "Ask HN: What does AI 2.0 look like?",
-        "url": "https://news.ycombinator.com/item?id=51082303",
-        "points": 17,
-        "comments": 28,
-        "created_at": "2026-12-28T05:26:04.000Z"
+        "title": "Mistral AI discloses breach, asks users to rotate credentials",
+        "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+        "points": 144,
+        "comments": 24,
+        "created_at": "2026-12-28T18:06:20.000Z"
       }
     ],
     "vibeCoding": [
+      {
+        "title": "Doomerism is more exhausting than AI",
+        "url": "https://news.ycombinator.com/item?id=51089986",
+        "points": 61,
+        "comments": 42,
+        "created_at": "2026-12-28T16:29:37.000Z"
+      },
+      {
+        "title": "Mistral warns Vibe users after intruder accessed temporary coding workspaces",
+        "url": "https://hacked.com/news/mistral-vibe-sandbox-access-notification/",
+        "points": 11,
+        "comments": 1,
+        "created_at": "2026-12-28T00:46:01.000Z"
+      },
       {
         "title": "Ask HN: Who is still coding and why?",
         "url": "https://news.ycombinator.com/item?id=51005488",
@@ -117,12 +131,19 @@
       {
         "title": "Ask HN: So, where is all the improvement?",
         "url": "https://news.ycombinator.com/item?id=50993690",
-        "points": 328,
+        "points": 329,
         "comments": 426,
         "created_at": "2026-12-21T17:27:26.000Z"
       }
     ],
     "progDb": [
+      {
+        "title": "Why is everyone excited to be unemployed?",
+        "url": "https://foal.neocities.org/post/llm_programming",
+        "points": 71,
+        "comments": 95,
+        "created_at": "2026-12-28T18:39:27.000Z"
+      },
       {
         "title": "Ask HN: Do you have a favorite AI model for programming? Why?",
         "url": "https://news.ycombinator.com/item?id=51072284",
@@ -133,30 +154,23 @@
       {
         "title": "Dither is a programming language for creative coding",
         "url": "https://dither-lang.netlify.app/",
-        "points": 202,
+        "points": 203,
         "comments": 49,
         "created_at": "2026-12-27T03:57:34.000Z"
       },
       {
+        "title": "Lockfree Programming: A Mental Model",
+        "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+        "points": 34,
+        "comments": 7,
+        "created_at": "2026-12-27T02:22:32.000Z"
+      },
+      {
         "title": "Ask HN: What is with the whole stop reading code posts?",
         "url": "https://news.ycombinator.com/item?id=51063238",
-        "points": 356,
-        "comments": 328,
+        "points": 357,
+        "comments": 333,
         "created_at": "2026-12-26T16:42:17.000Z"
-      },
-      {
-        "title": "What makes a quantum programming language?",
-        "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
-        "points": 63,
-        "comments": 13,
-        "created_at": "2026-12-25T17:59:16.000Z"
-      },
-      {
-        "title": "Ask HN: How on Earth do you begin to study for staff interviews?",
-        "url": "https://news.ycombinator.com/item?id=51046492",
-        "points": 15,
-        "comments": 3,
-        "created_at": "2026-12-25T05:45:37.000Z"
       }
     ]
   }
