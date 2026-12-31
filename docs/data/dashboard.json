@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-31T13:55:49.846Z",
+  "updatedAt": "2026-12-31T23:10:49.013Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 12.4,
-      "humidity": 64,
-      "wind_kph": 18.2,
-      "weather_code": 2,
-      "weather_desc": "Partly cloudy"
+      "temp_c": 6.6,
+      "humidity": 80,
+      "wind_kph": 5.3,
+      "weather_code": 0,
+      "weather_desc": "Clear sky"
     },
     "tomorrow": {
-      "date": "2027-01-01",
-      "temp_max_c": 13.1,
-      "temp_min_c": 5.8,
-      "humidity_max": 85,
-      "humidity_min": 61,
-      "wind_kph": 9.6,
-      "weather_code": 2,
-      "weather_desc": "Partly cloudy"
+      "date": "2027-01-02",
+      "temp_max_c": 14.6,
+      "temp_min_c": 5.2,
+      "humidity_max": 86,
+      "humidity_min": 42,
+      "wind_kph": 27.5,
+      "weather_code": 3,
+      "weather_desc": "Overcast"
     }
   },
   "metals": {
     "goldUSD": 3521.41,
     "oilUSD": 79,
-    "updatedAt": "2026-12-31T13:55:49.846Z",
+    "updatedAt": "2026-12-31T23:10:49.013Z",
     "gold24KUSD": 113.22,
     "gold21KUSD": 99.06,
     "gold18KUSD": 84.91,
@@ -64,39 +64,39 @@
   "news": {
     "ai": [
       {
-        "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-        "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-        "points": 299,
-        "comments": 302,
-        "created_at": "2026-12-31T09:16:33.000Z"
+        "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+        "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+        "points": 36,
+        "comments": 16,
+        "created_at": "2026-12-31T22:05:10.000Z"
       },
       {
-        "title": "California outlaws free AI tools that won't tag your pictures",
-        "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-        "points": 147,
-        "comments": 46,
-        "created_at": "2026-12-31T08:00:01.000Z"
+        "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+        "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+        "points": 92,
+        "comments": 33,
+        "created_at": "2026-12-31T19:27:22.000Z"
       },
       {
-        "title": "What Are Humans Worth in a Post-AI World?",
-        "url": "https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai",
-        "points": 17,
-        "comments": 17,
-        "created_at": "2026-12-30T23:47:53.000Z"
+        "title": "I'm a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+        "url": "https://theconversation.com/ai-scribes-are-coming-to-your-hospital-bedside-raising-questions-about-privacy-accuracy-and-consent-297118",
+        "points": 22,
+        "comments": 15,
+        "created_at": "2026-12-31T18:08:16.000Z"
       },
       {
-        "title": "The Most Important Question of the Post-AI Era",
-        "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+        "title": "Microsoft's AI Chief: 15 predictions for 2027",
+        "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
         "points": 66,
-        "comments": 69,
-        "created_at": "2026-12-30T23:16:43.000Z"
+        "comments": 72,
+        "created_at": "2026-12-31T16:34:00.000Z"
       },
       {
-        "title": "Meta AI chief: Humans are 'retards' and tech will replace them",
-        "url": "https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g",
-        "points": 43,
-        "comments": 1,
-        "created_at": "2026-12-30T22:32:15.000Z"
+        "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
+        "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+        "points": 27,
+        "comments": 5,
+        "created_at": "2026-12-31T15:09:57.000Z"
       }
     ],
     "vibeCoding": [
@@ -138,6 +138,13 @@
     ],
     "progDb": [
       {
+        "title": "9,502 programming languages in one self-reproducing loop",
+        "url": "https://ghuntley.com/quine/",
+        "points": 149,
+        "comments": 100,
+        "created_at": "2026-12-31T13:55:13.000Z"
+      },
+      {
         "title": "RTX 3090 compiles 1.46M lines of Linux kernel code 49x faster than an AMD CPU",
         "url": "https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries",
         "points": 16,
@@ -154,7 +161,7 @@
       {
         "title": "Why is everyone excited to be unemployed?",
         "url": "https://foal.neocities.org/post/llm_programming",
-        "points": 107,
+        "points": 108,
         "comments": 109,
         "created_at": "2026-12-28T18:39:27.000Z"
       },
@@ -164,13 +171,6 @@
         "points": 12,
         "comments": 5,
         "created_at": "2026-12-28T16:19:28.000Z"
-      },
-      {
-        "title": "Ask HN: Do you have a favorite AI model for programming? Why?",
-        "url": "https://news.ycombinator.com/item?id=51072284",
-        "points": 14,
-        "comments": 10,
-        "created_at": "2026-12-27T10:05:26.000Z"
       }
     ]
   }
