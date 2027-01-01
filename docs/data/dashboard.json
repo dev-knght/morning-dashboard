@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2027-01-01T14:32:26.815Z",
+  "updatedAt": "2027-01-01T23:16:03.671Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 11.9,
-      "humidity": 69,
-      "wind_kph": 5.8,
+      "temp_c": 5.8,
+      "humidity": 87,
+      "wind_kph": 8.1,
       "weather_code": 1,
       "weather_desc": "Mainly clear"
     },
     "tomorrow": {
-      "date": "2027-01-02",
-      "temp_max_c": 15,
-      "temp_min_c": 5.4,
-      "humidity_max": 89,
-      "humidity_min": 41,
-      "wind_kph": 28.2,
+      "date": "2027-01-03",
+      "temp_max_c": 15.4,
+      "temp_min_c": 6.5,
+      "humidity_max": 56,
+      "humidity_min": 33,
+      "wind_kph": 30.5,
       "weather_code": 3,
       "weather_desc": "Overcast"
     }
@@ -23,7 +23,7 @@
   "metals": {
     "goldUSD": 3576.67,
     "oilUSD": 79,
-    "updatedAt": "2027-01-01T14:32:26.815Z",
+    "updatedAt": "2027-01-01T23:16:03.671Z",
     "gold24KUSD": 114.99,
     "gold21KUSD": 100.62,
     "gold18KUSD": 86.24,
@@ -64,42 +64,49 @@
   "news": {
     "ai": [
       {
-        "title": "Ask HN: What career will you switch to when AI replaces developers?",
-        "url": "https://news.ycombinator.com/item?id=51146328",
-        "points": 40,
-        "comments": 92,
-        "created_at": "2027-01-01T13:04:49.000Z"
+        "title": "Detecting speech without AI in just 18 KiB of C",
+        "url": "https://arxiv.org/abs/2612.49265",
+        "points": 76,
+        "comments": 18,
+        "created_at": "2027-01-01T20:54:03.000Z"
       },
       {
-        "title": "Open Game Master – Self Hosted D&D Server with AI DM",
-        "url": "https://opengamemaster.com/",
-        "points": 39,
-        "comments": 33,
-        "created_at": "2027-01-01T01:22:38.000Z"
-      },
-      {
-        "title": "AI isn't out of control. Its CEOs are",
-        "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-        "points": 182,
-        "comments": 44,
-        "created_at": "2027-01-01T01:20:18.000Z"
-      },
-      {
-        "title": "The Cheapest AI Can Be the Most Expensive",
-        "url": "https://enholm.net/2026/12/31/the-cheapest-ai-can-be-the-most-expensive/",
+        "title": "False god: Christian music charts are dominated by AI music",
+        "url": "https://theweek.com/culture-life/music/false-god-christian-music-charts-are-dominated-by-ai-music",
         "points": 12,
-        "comments": 1,
-        "created_at": "2027-01-01T00:39:26.000Z"
+        "comments": 5,
+        "created_at": "2027-01-01T18:41:28.000Z"
       },
       {
-        "title": "AI prevents racism by erasing races",
-        "url": "https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races",
-        "points": 21,
-        "comments": 2,
-        "created_at": "2026-12-31T23:46:35.000Z"
+        "title": "Crusader Kings III and AI Use",
+        "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+        "points": 96,
+        "comments": 138,
+        "created_at": "2027-01-01T16:24:32.000Z"
+      },
+      {
+        "title": "The frustrations of Show HN in the AI age",
+        "url": "https://timjansen.id/p/feed/post/21",
+        "points": 249,
+        "comments": 163,
+        "created_at": "2027-01-01T15:42:20.000Z"
+      },
+      {
+        "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+        "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+        "points": 423,
+        "comments": 372,
+        "created_at": "2027-01-01T15:04:49.000Z"
       }
     ],
     "vibeCoding": [
+      {
+        "title": "Show HN: mi1gba – Run Monkey Island 1 on a GBA",
+        "url": "https://github.com/iamjackg/mi1gba",
+        "points": 20,
+        "comments": 2,
+        "created_at": "2027-01-01T16:56:17.000Z"
+      },
       {
         "title": "Doomerism is more exhausting than AI",
         "url": "https://news.ycombinator.com/item?id=51089986",
@@ -127,28 +134,21 @@
         "points": 30,
         "comments": 15,
         "created_at": "2026-12-21T20:12:59.000Z"
-      },
-      {
-        "title": "Ask HN: So, where is all the improvement?",
-        "url": "https://news.ycombinator.com/item?id=50993690",
-        "points": 330,
-        "comments": 428,
-        "created_at": "2026-12-21T17:27:26.000Z"
       }
     ],
     "progDb": [
       {
         "title": "Tell HN: Today I have some hope about programming",
         "url": "https://news.ycombinator.com/item?id=51142125",
-        "points": 144,
-        "comments": 72,
+        "points": 155,
+        "comments": 77,
         "created_at": "2027-01-01T02:45:08.000Z"
       },
       {
         "title": "9,502 programming languages in one self-reproducing loop",
         "url": "https://ghuntley.com/quine/",
-        "points": 173,
-        "comments": 109,
+        "points": 179,
+        "comments": 111,
         "created_at": "2026-12-31T13:55:13.000Z"
       },
       {
