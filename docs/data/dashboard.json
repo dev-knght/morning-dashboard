@@ -1,62 +1,62 @@
 {
-  "updatedAt": "2026-12-31T23:10:49.013Z",
+  "updatedAt": "2027-01-01T14:32:26.815Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 6.6,
-      "humidity": 80,
-      "wind_kph": 5.3,
-      "weather_code": 0,
-      "weather_desc": "Clear sky"
+      "temp_c": 11.9,
+      "humidity": 69,
+      "wind_kph": 5.8,
+      "weather_code": 1,
+      "weather_desc": "Mainly clear"
     },
     "tomorrow": {
       "date": "2027-01-02",
-      "temp_max_c": 14.6,
-      "temp_min_c": 5.2,
-      "humidity_max": 86,
-      "humidity_min": 42,
-      "wind_kph": 27.5,
+      "temp_max_c": 15,
+      "temp_min_c": 5.4,
+      "humidity_max": 89,
+      "humidity_min": 41,
+      "wind_kph": 28.2,
       "weather_code": 3,
       "weather_desc": "Overcast"
     }
   },
   "metals": {
-    "goldUSD": 3521.41,
+    "goldUSD": 3576.67,
     "oilUSD": 79,
-    "updatedAt": "2026-12-31T23:10:49.013Z",
-    "gold24KUSD": 113.22,
-    "gold21KUSD": 99.06,
-    "gold18KUSD": 84.91,
-    "gold24KJD": 80.27,
-    "gold21KJD": 70.24,
-    "gold18KJD": 60.2
+    "updatedAt": "2027-01-01T14:32:26.815Z",
+    "gold24KUSD": 114.99,
+    "gold21KUSD": 100.62,
+    "gold18KUSD": 86.24,
+    "gold24KJD": 81.53,
+    "gold21KJD": 71.34,
+    "gold18KJD": 61.15
   },
   "exchange": {
     "JOD": 0.709
   },
   "prayer": {
-    "fajr": "06:24",
-    "maghrib": "17:42",
-    "date": "31 Dec 2031"
+    "fajr": "05:25",
+    "maghrib": "16:43",
+    "date": "01 Jan 2001"
   },
   "events": [
     {
-      "date": "2026-01-01",
+      "date": "2027-01-01",
       "name": "New Year's Day",
       "type": "Public Holiday"
     },
     {
-      "date": "2026-05-01",
+      "date": "2027-05-01",
       "name": "Labour Day",
       "type": "Public Holiday"
     },
     {
-      "date": "2026-11-25",
+      "date": "2027-11-25",
       "name": "Independence Day",
       "type": "National"
     },
     {
-      "date": "2026-12-25",
+      "date": "2027-12-25",
       "name": "Christmas Day",
       "type": "Public Holiday"
     }
@@ -64,39 +64,39 @@
   "news": {
     "ai": [
       {
-        "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-        "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-        "points": 36,
-        "comments": 16,
-        "created_at": "2026-12-31T22:05:10.000Z"
+        "title": "Ask HN: What career will you switch to when AI replaces developers?",
+        "url": "https://news.ycombinator.com/item?id=51146328",
+        "points": 40,
+        "comments": 92,
+        "created_at": "2027-01-01T13:04:49.000Z"
       },
       {
-        "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
-        "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-        "points": 92,
+        "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+        "url": "https://opengamemaster.com/",
+        "points": 39,
         "comments": 33,
-        "created_at": "2026-12-31T19:27:22.000Z"
+        "created_at": "2027-01-01T01:22:38.000Z"
       },
       {
-        "title": "I'm a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
-        "url": "https://theconversation.com/ai-scribes-are-coming-to-your-hospital-bedside-raising-questions-about-privacy-accuracy-and-consent-297118",
-        "points": 22,
-        "comments": 15,
-        "created_at": "2026-12-31T18:08:16.000Z"
+        "title": "AI isn't out of control. Its CEOs are",
+        "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+        "points": 182,
+        "comments": 44,
+        "created_at": "2027-01-01T01:20:18.000Z"
       },
       {
-        "title": "Microsoft's AI Chief: 15 predictions for 2027",
-        "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
-        "points": 66,
-        "comments": 72,
-        "created_at": "2026-12-31T16:34:00.000Z"
+        "title": "The Cheapest AI Can Be the Most Expensive",
+        "url": "https://enholm.net/2026/12/31/the-cheapest-ai-can-be-the-most-expensive/",
+        "points": 12,
+        "comments": 1,
+        "created_at": "2027-01-01T00:39:26.000Z"
       },
       {
-        "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
-        "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
-        "points": 27,
-        "comments": 5,
-        "created_at": "2026-12-31T15:09:57.000Z"
+        "title": "AI prevents racism by erasing races",
+        "url": "https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races",
+        "points": 21,
+        "comments": 2,
+        "created_at": "2026-12-31T23:46:35.000Z"
       }
     ],
     "vibeCoding": [
@@ -131,17 +131,24 @@
       {
         "title": "Ask HN: So, where is all the improvement?",
         "url": "https://news.ycombinator.com/item?id=50993690",
-        "points": 329,
-        "comments": 427,
+        "points": 330,
+        "comments": 428,
         "created_at": "2026-12-21T17:27:26.000Z"
       }
     ],
     "progDb": [
       {
+        "title": "Tell HN: Today I have some hope about programming",
+        "url": "https://news.ycombinator.com/item?id=51142125",
+        "points": 144,
+        "comments": 72,
+        "created_at": "2027-01-01T02:45:08.000Z"
+      },
+      {
         "title": "9,502 programming languages in one self-reproducing loop",
         "url": "https://ghuntley.com/quine/",
-        "points": 149,
-        "comments": 100,
+        "points": 173,
+        "comments": 109,
         "created_at": "2026-12-31T13:55:13.000Z"
       },
       {
@@ -164,13 +171,6 @@
         "points": 108,
         "comments": 109,
         "created_at": "2026-12-28T18:39:27.000Z"
-      },
-      {
-        "title": "Are the Pelicans Unique?",
-        "url": "https://www.justindfuller.com/programming/are-the-pelicans-unique",
-        "points": 12,
-        "comments": 5,
-        "created_at": "2026-12-28T16:19:28.000Z"
       }
     ]
   }
