@@ -1,32 +1,32 @@
 {
-  "updatedAt": "2027-01-01T23:16:03.671Z",
+  "updatedAt": "2027-01-02T13:03:53.032Z",
   "timezone": "Asia/Amman",
   "weather": {
     "current": {
-      "temp_c": 5.8,
-      "humidity": 87,
-      "wind_kph": 8.1,
-      "weather_code": 1,
-      "weather_desc": "Mainly clear"
+      "temp_c": 15.2,
+      "humidity": 37,
+      "wind_kph": 22.4,
+      "weather_code": 2,
+      "weather_desc": "Partly cloudy"
     },
     "tomorrow": {
       "date": "2027-01-03",
-      "temp_max_c": 15.4,
-      "temp_min_c": 6.5,
-      "humidity_max": 56,
-      "humidity_min": 33,
-      "wind_kph": 30.5,
+      "temp_max_c": 15.3,
+      "temp_min_c": 6.1,
+      "humidity_max": 54,
+      "humidity_min": 31,
+      "wind_kph": 30,
       "weather_code": 3,
       "weather_desc": "Overcast"
     }
   },
   "metals": {
-    "goldUSD": 3576.67,
+    "goldUSD": 3576.81,
     "oilUSD": 79,
-    "updatedAt": "2027-01-01T23:16:03.671Z",
-    "gold24KUSD": 114.99,
+    "updatedAt": "2027-01-02T13:03:53.032Z",
+    "gold24KUSD": 115,
     "gold21KUSD": 100.62,
-    "gold18KUSD": 86.24,
+    "gold18KUSD": 86.25,
     "gold24KJD": 81.53,
     "gold21KJD": 71.34,
     "gold18KJD": 61.15
@@ -36,8 +36,8 @@
   },
   "prayer": {
     "fajr": "05:25",
-    "maghrib": "16:43",
-    "date": "01 Jan 2001"
+    "maghrib": "16:44",
+    "date": "02 Jan 2002"
   },
   "events": [
     {
@@ -64,46 +64,46 @@
   "news": {
     "ai": [
       {
-        "title": "Detecting speech without AI in just 18 KiB of C",
-        "url": "https://arxiv.org/abs/2612.49265",
-        "points": 76,
-        "comments": 18,
-        "created_at": "2027-01-01T20:54:03.000Z"
+        "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+        "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+        "points": 22,
+        "comments": 12,
+        "created_at": "2027-01-02T11:48:35.000Z"
       },
       {
-        "title": "False god: Christian music charts are dominated by AI music",
-        "url": "https://theweek.com/culture-life/music/false-god-christian-music-charts-are-dominated-by-ai-music",
-        "points": 12,
-        "comments": 5,
-        "created_at": "2027-01-01T18:41:28.000Z"
+        "title": "Incoming US House speaker Jeffries urges AI pause",
+        "url": "https://www.reuters.com/legal/litigation/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-2027-01-01/",
+        "points": 11,
+        "comments": 3,
+        "created_at": "2027-01-02T05:25:40.000Z"
       },
       {
-        "title": "Crusader Kings III and AI Use",
-        "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
-        "points": 96,
-        "comments": 138,
-        "created_at": "2027-01-01T16:24:32.000Z"
+        "title": "AI Has Dehumanized Me",
+        "url": "https://news.ycombinator.com/item?id=51154938",
+        "points": 36,
+        "comments": 40,
+        "created_at": "2027-01-02T01:28:29.000Z"
       },
       {
-        "title": "The frustrations of Show HN in the AI age",
-        "url": "https://timjansen.id/p/feed/post/21",
-        "points": 249,
-        "comments": 163,
-        "created_at": "2027-01-01T15:42:20.000Z"
+        "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+        "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/",
+        "points": 26,
+        "comments": 7,
+        "created_at": "2027-01-01T23:49:39.000Z"
       },
       {
-        "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-        "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-        "points": 423,
-        "comments": 372,
-        "created_at": "2027-01-01T15:04:49.000Z"
+        "title": "Porkbun's AI-generated blog post shilling for .web",
+        "url": "https://porkbun.com/tld/web",
+        "points": 23,
+        "comments": 8,
+        "created_at": "2027-01-01T22:43:18.000Z"
       }
     ],
     "vibeCoding": [
       {
         "title": "Show HN: mi1gba – Run Monkey Island 1 on a GBA",
         "url": "https://github.com/iamjackg/mi1gba",
-        "points": 20,
+        "points": 27,
         "comments": 2,
         "created_at": "2027-01-01T16:56:17.000Z"
       },
@@ -138,17 +138,24 @@
     ],
     "progDb": [
       {
+        "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+        "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+        "points": 22,
+        "comments": 12,
+        "created_at": "2027-01-02T11:48:35.000Z"
+      },
+      {
         "title": "Tell HN: Today I have some hope about programming",
         "url": "https://news.ycombinator.com/item?id=51142125",
-        "points": 155,
-        "comments": 77,
+        "points": 159,
+        "comments": 79,
         "created_at": "2027-01-01T02:45:08.000Z"
       },
       {
         "title": "9,502 programming languages in one self-reproducing loop",
         "url": "https://ghuntley.com/quine/",
-        "points": 179,
-        "comments": 111,
+        "points": 181,
+        "comments": 113,
         "created_at": "2026-12-31T13:55:13.000Z"
       },
       {
@@ -164,13 +171,6 @@
         "points": 18,
         "comments": 2,
         "created_at": "2026-12-30T02:00:08.000Z"
-      },
-      {
-        "title": "Why is everyone excited to be unemployed?",
-        "url": "https://foal.neocities.org/post/llm_programming",
-        "points": 108,
-        "comments": 109,
-        "created_at": "2026-12-28T18:39:27.000Z"
       }
     ]
   }
